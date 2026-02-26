@@ -2,11 +2,39 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EverydayPicks — Honest Reviews of the Products You Buy Every Month</title>
-<meta name="description" content="Independent reviews of everyday household essentials — coffee pods, laundry detergent, paper towels, dish soap, toilet paper, vitamins, and more. Real testing, honest rankings.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>EverydayPicks — Honest Reviews of Household Essentials You Buy Every Month</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Independent reviews of everyday household products — coffee pods, laundry detergent, paper towels, dish soap, toilet paper, and vitamins. Real testing, honest rankings, no sponsored fluff.">
+  <meta name="keywords" content="best household products, everyday essentials review, best coffee pods, best laundry pods, best paper towels, best dish soap, best toilet paper, best multivitamins">
+  <meta name="author" content="EverydayPicks">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://everydaypicks.site/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EverydayPicks">
+  <meta property="og:title" content="EverydayPicks — Stop Guessing. Buy the Right Thing.">
+  <meta property="og:description" content="We test the household products you buy every month so you don't have to. Honest rankings across 6 categories.">
+  <meta property="og:url" content="https://everydaypicks.site/">
+  <meta property="og:image" content="https://everydaypicks.site/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EverydayPicks — Stop Guessing. Buy the Right Thing.">
+  <meta name="twitter:description" content="We test the household products you buy every month so you don't have to. Honest rankings across 6 categories.">
+  <meta name="twitter:image" content="https://everydaypicks.site/og-image.jpg">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="192x192" href="apple-touch-icon.png">
+  <link rel="dns-prefetch" href="https://www.amazon.com">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"EverydayPicks","url":"https://everydaypicks.site","logo":"https://everydaypicks.site/favicon.svg"}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"EverydayPicks","url":"https://everydaypicks.site","description":"Independent reviews of everyday household essentials.","potentialAction":{"@type":"SearchAction","target":"https://everydaypicks.site/?s={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":"EverydayPicks — Honest Reviews of Household Essentials You Buy Every Month","description":"Independent reviews of everyday household products — coffee pods, laundry detergent, paper towels, dish soap, toilet paper, and vitamins. Real testing, honest rankings, no sponsored fluff.","url":"https://everydaypicks.site/","publisher":{"@type":"Organization","name":"EverydayPicks","url":"https://everydaypicks.site","logo":{"@type":"ImageObject","url":"https://everydaypicks.site/favicon.svg"}}}
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0c0c0e;
@@ -920,8 +948,10 @@
   <div class="newsletter-inner">
     <h2>New guide every month</h2>
     <p>We publish one new product guide per month. Subscribe and we'll send it straight to your inbox — no spam, no fluff, just the new guide.</p>
-    <form class="newsletter-form" onsubmit="return false">
-      <input type="email" class="newsletter-input" placeholder="your@email.com">
+    <form class="newsletter-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="newsletter-form">
+      <input type="hidden" name="form-name" value="newsletter">
+      <input type="hidden" name="bot-field" style="display:none">
+      <input type="email" name="email" class="newsletter-input" placeholder="your@email.com" required>
       <button type="submit" class="newsletter-btn">Subscribe</button>
     </form>
     <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
@@ -974,6 +1004,16 @@
     </div>
   </div>
 </footer>
+
+
+<!-- Hidden Netlify contact form (detected at build time) -->
+<form name="contact" netlify netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="contact">
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="text" name="subject">
+  <textarea name="message"></textarea>
+</form>
 
 <!-- ── MODAL OVERLAY ── -->
 <div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.78);z-index:1000;backdrop-filter:blur(6px);"></div>
@@ -1098,20 +1138,60 @@
     document.body.style.overflow = '';
   }
 
-  function handleContactSubmit() {
+  // Newsletter form — AJAX submit to Netlify
+  document.getElementById('newsletter-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const email = form.querySelector('[name="email"]').value.trim();
+    if (!email) return;
+    const btn = form.querySelector('button');
+    btn.textContent = 'Subscribing...';
+    btn.disabled = true;
+    try {
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ 'form-name': 'newsletter', email }).toString()
+      });
+      form.innerHTML = '<p style="color:#f59e0b;font-weight:700;font-size:0.9rem;text-align:center;padding:8px 0">✅ You're subscribed! We'll send the next guide your way.</p>';
+    } catch(err) {
+      btn.textContent = 'Subscribe';
+      btn.disabled = false;
+      alert('Something went wrong. Please try again.');
+    }
+  });
+
+  // Contact form — AJAX submit to Netlify
+  async function handleContactSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('contact-modal-form');
     const name = document.getElementById('contact-name')?.value.trim();
     const email = document.getElementById('contact-email')?.value.trim();
     const message = document.getElementById('contact-message')?.value.trim();
     if (!name || !email || !message) {
-      alert('Please fill in your name, email, and message before sending.');
+      alert('Please fill in your name, email, and message.');
       return;
     }
-    document.getElementById('modal-body').innerHTML = `
-      <div class="modal-success">
-        <div class="success-icon">✅</div>
-        <div class="success-title">Message sent!</div>
-        <div class="success-sub">Thanks for reaching out, ${name}. We'll get back to you at ${email} within 1–2 business days.</div>
-      </div>`;
+    const btn = form.querySelector('button[type="submit"]');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    try {
+      await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
+      document.getElementById('modal-body').innerHTML = `
+        <div class="modal-success">
+          <div class="success-icon">✅</div>
+          <div class="success-title">Message sent!</div>
+          <div class="success-sub">Thanks ${name} — we'll reply to ${email} within 1–2 business days.</div>
+        </div>`;
+    } catch(err) {
+      btn.textContent = 'Send Message →';
+      btn.disabled = false;
+      alert('Something went wrong. Please try again.');
+    }
   }
 
   // Close on Escape key

@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block access to any future admin or private directories
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://everydaypicks.site/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 1
