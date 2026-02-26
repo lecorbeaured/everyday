@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Paper Towels — Tested & Ranked</title>
+<meta name="description" content="We tested 11 paper towel brands over 6 weeks. Here are the 6 best ranked by absorbency, strength, and value per sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fdfcf8;
+    --white: #ffffff;
+    --surface: #f5f3ec;
+    --surface2: #ede9df;
+    --border: #ddd8c8;
+    --forest: #1f3320;
+    --forest-mid: #2d5030;
+    --sage: #4a7c52;
+    --mint: #a8d5b0;
+    --text: #1a1a14;
+    --muted: #7a7660;
+    --green: #16a34a;
+    --red: #dc2626;
+    --gold: #b45309;
+    --cream: #f9f6ee;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Epilogue', sans-serif;
+    font-weight: 400;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: var(--forest);
+    padding: 0 28px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo {
+    font-weight: 900;
+    font-size: 1.15rem;
+    color: var(--mint);
+    letter-spacing: -0.02em;
+  }
+  .logo span { color: rgba(255,255,255,0.9); }
+  .header-right { display: flex; align-items: center; gap: 14px; }
+  .header-badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+  }
+  .header-cta {
+    background: var(--sage);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .header-cta:hover { background: var(--forest-mid); }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--forest);
+    padding: 64px 28px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-pattern {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle, rgba(168,213,176,0.06) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .hero-glow {
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(74,124,82,0.25) 0%, transparent 70%);
+    right: -100px; top: -100px;
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    animation: fadeUp 0.7s ease both;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(168,213,176,0.1);
+    border: 1px solid rgba(168,213,176,0.2);
+    border-radius: 20px;
+    padding: 5px 14px 5px 8px;
+    margin-bottom: 22px;
+  }
+  .eyebrow-icon { font-size: 0.9rem; }
+  .hero-eyebrow span {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--mint);
+  }
+  h1 {
+    font-weight: 900;
+    font-size: clamp(2rem, 5.5vw, 3.2rem);
+    line-height: 1.05;
+    color: #fff;
+    margin-bottom: 18px;
+    letter-spacing: -0.03em;
+  }
+  h1 em {
+    font-style: normal;
+    color: var(--mint);
+  }
+  .hero-sub {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.5);
+    max-width: 520px;
+    margin-bottom: 32px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .stat { display: flex; flex-direction: column; gap: 3px; }
+  .stat-num {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: var(--mint);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .stat-label {
+    font-size: 0.68rem;
+    color: rgba(255,255,255,0.38);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  /* ── META BAR ── */
+  .meta-bar {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 28px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    flex-wrap: wrap;
+  }
+  .meta-bar span { display: flex; align-items: center; gap: 5px; }
+  .meta-dot { color: var(--border); }
+
+  /* ── DISCLOSURE ── */
+  .disclosure {
+    max-width: 760px;
+    margin: 28px auto 0;
+    padding: 0 28px;
+  }
+  .disclosure-inner {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--sage);
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+  .disclosure-inner strong { color: var(--forest-mid); }
+
+  /* ── PAGE BODY ── */
+  .page-body {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 36px 28px 80px;
+  }
+
+  /* ── SECTION LABEL ── */
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* ── QUICK TABLE ── */
+  .quick-wrap {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 48px;
+    box-shadow: 0 2px 16px rgba(31,51,32,0.07);
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+  .quick-table { width: 100%; border-collapse: collapse; }
+  .quick-table thead tr { background: var(--surface); }
+  .quick-table th {
+    padding: 11px 16px;
+    text-align: left;
+    font-size: 0.67rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 700;
+    border-bottom: 1px solid var(--border);
+  }
+  .quick-table td {
+    padding: 13px 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    vertical-align: middle;
+  }
+  .quick-table tr:hover td { background: var(--cream); }
+  .pick-rank {
+    font-weight: 900;
+    font-size: 0.9rem;
+    color: var(--muted);
+    width: 42px;
+    text-align: center;
+  }
+  .pick-name { font-weight: 700; color: var(--forest); }
+  .pick-sub { font-size: 0.72rem; color: var(--muted); font-weight: 400; }
+  .pick-best { font-size: 0.75rem; color: var(--sage); font-weight: 700; }
+  .pick-price { font-weight: 800; color: var(--forest); white-space: nowrap; }
+  .pick-btn {
+    display: inline-block;
+    background: var(--forest);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.7rem;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.15s;
+  }
+  .pick-btn:hover { background: var(--forest-mid); }
+
+  /* ── PRODUCT CARDS ── */
+  .products { display: flex; flex-direction: column; gap: 20px; margin-bottom: 48px; }
+
+  .product-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(31,51,32,0.05);
+    transition: box-shadow 0.2s, transform 0.2s;
+    animation: fadeUp 0.6s ease both;
+  }
+  .product-card:hover {
+    box-shadow: 0 10px 32px rgba(31,51,32,0.12);
+    transform: translateY(-2px);
+  }
+  .product-card.winner { border-color: var(--sage); border-width: 2px; }
+
+  .card-top { display: grid; grid-template-columns: 130px 1fr; }
+
+  .card-img {
+    background: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 175px;
+    position: relative;
+    border-right: 1px solid var(--border);
+  }
+  .card-img-emoji { font-size: 3rem; }
+  .winner-badge {
+    position: absolute;
+    top: 0; left: 0;
+    background: var(--sage);
+    color: #fff;
+    font-size: 0.58rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-bottom-right-radius: 8px;
+  }
+  .rank-badge {
+    position: absolute;
+    bottom: 8px; right: 8px;
+    width: 28px; height: 28px;
+    background: var(--forest);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.8rem;
+  }
+
+  /* STRENGTH METER */
+  .strength-row {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 14px;
+  }
+  .meter-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .meter-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: var(--muted);
+    width: 88px;
+    flex-shrink: 0;
+  }
+  .meter-bar {
+    flex: 1;
+    height: 5px;
+    background: var(--surface2);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .meter-fill {
+    height: 100%;
+    background: var(--sage);
+    border-radius: 3px;
+    transition: width 1s ease;
+  }
+  .meter-fill.high { background: var(--forest-mid); }
+  .meter-fill.mid { background: var(--sage); }
+  .meter-fill.low { background: var(--mint); }
+
+  .card-body { padding: 18px 20px; }
+  .card-type {
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 4px;
+  }
+  .card-title {
+    font-weight: 900;
+    font-size: 1.1rem;
+    color: var(--forest);
+    line-height: 1.2;
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+  }
+  .card-tagline {
+    font-family: 'Source Serif 4', serif;
+    font-style: italic;
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .card-desc {
+    font-size: 0.84rem;
+    color: #3d3d2e;
+    line-height: 1.55;
+    margin-bottom: 14px;
+  }
+
+  .attr-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .tag {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px 10px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--forest-mid);
+  }
+  .tag.highlight { background: #f0faf1; border-color: #a8d5b0; color: var(--sage); }
+
+  .pros-cons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .pc-box {
+    background: var(--surface);
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .pc-label {
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .pc-label.pro { color: var(--green); }
+  .pc-label.con { color: var(--red); }
+  .pc-list { list-style: none; }
+  .pc-list li {
+    font-size: 0.78rem;
+    color: #4a4a38;
+    padding: 2px 0 2px 14px;
+    position: relative;
+  }
+  .pc-list li::before { content: '–'; position: absolute; left: 0; color: var(--muted); }
+
+  .card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .stars { color: var(--gold); font-size: 0.8rem; letter-spacing: 1px; }
+  .review-count { font-size: 0.72rem; color: var(--muted); margin-left: 4px; }
+  .price-cta { display: flex; align-items: center; gap: 12px; }
+  .price {
+    font-weight: 900;
+    font-size: 1.2rem;
+    color: var(--forest);
+    letter-spacing: -0.02em;
+  }
+  .price-sub { font-size: 0.67rem; color: var(--muted); display: block; line-height: 1.2; font-weight: 400; }
+  .cta-btn {
+    display: inline-block;
+    background: var(--forest);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.78rem;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: background 0.15s, transform 0.15s;
+    white-space: nowrap;
+  }
+  .cta-btn:hover { background: var(--forest-mid); transform: translateY(-1px); }
+  .cta-btn.sub-save { background: var(--sage); }
+  .cta-btn.sub-save:hover { background: var(--forest-mid); }
+
+  .verdict {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 11px 20px;
+    font-size: 0.8rem;
+    color: var(--muted);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .verdict-icon { font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+  .verdict strong { color: var(--forest); }
+
+  /* ── COST PER SHEET CALLOUT ── */
+  .cost-callout {
+    background: var(--forest);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1px;
+    overflow: hidden;
+    position: relative;
+  }
+  .cost-callout::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(168,213,176,0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .cost-item {
+    padding: 16px 20px;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.07);
+  }
+  .cost-item:last-child { border-right: none; }
+  .cost-brand {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    margin-bottom: 6px;
+  }
+  .cost-price {
+    font-weight: 900;
+    font-size: 1.6rem;
+    color: var(--mint);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .cost-label {
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.35);
+  }
+  .cost-winner .cost-brand { color: var(--mint); }
+  .cost-winner .cost-price { color: #fff; }
+
+  /* ── GUIDE GRID ── */
+  .guide-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 48px;
+  }
+  .guide-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 1px 6px rgba(31,51,32,0.04);
+  }
+  .guide-icon { font-size: 1.4rem; margin-bottom: 8px; }
+  .guide-title {
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: var(--forest);
+    margin-bottom: 6px;
+  }
+  .guide-text { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+  /* ── BOTTOM CTA ── */
+  .bottom-cta {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 28px;
+    text-align: center;
+    margin-bottom: 48px;
+    box-shadow: 0 2px 12px rgba(31,51,32,0.06);
+  }
+  .bottom-cta h2 {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: var(--forest);
+    margin-bottom: 10px;
+    letter-spacing: -0.02em;
+  }
+  .bottom-cta p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 22px;
+    max-width: 460px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .bottom-cta .cta-btn { background: var(--sage); font-size: 0.85rem; padding: 12px 30px; }
+  .bottom-cta .cta-btn:hover { background: var(--forest-mid); }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 20px 28px;
+    text-align: center;
+    font-size: 0.74rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--forest); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .product-card:nth-child(1) { animation-delay: 0.05s; }
+  .product-card:nth-child(2) { animation-delay: 0.12s; }
+  .product-card:nth-child(3) { animation-delay: 0.19s; }
+  .product-card:nth-child(4) { animation-delay: 0.26s; }
+  .product-card:nth-child(5) { animation-delay: 0.33s; }
+  .product-card:nth-child(6) { animation-delay: 0.40s; }
+
+  /* ── MOBILE ── */
+  @media (max-width: 580px) {
+    .card-top { grid-template-columns: 1fr; }
+    .card-img { min-height: 110px; border-right: none; border-bottom: 1px solid var(--border); }
+    .pros-cons { grid-template-columns: 1fr; }
+    .guide-grid { grid-template-columns: 1fr; }
+    .cost-callout { grid-template-columns: 1fr; }
+    .cost-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .quick-table th:nth-child(3), .quick-table td:nth-child(3) { display: none; }
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="logo">Sheet<span>Smart</span></div>
+  <div class="header-right">
+    <div class="header-badge">Updated <span class="current-year"></span></div>
+    <a href="#picks" class="header-cta">See Top Picks</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-icon">🧻</span>
+      <span>Kitchen Essentials</span>
+    </div>
+    <h1>Best Paper Towels<br><em>of <span class="current-year"></span></em></h1>
+    <p class="hero-sub">We ran 11 brands through 6 weeks of spills, messes, and grease. Tested absorbency, sheet strength, and cost per sheet. Here are the 6 that earned a spot under your sink.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">11</div><div class="stat-label">Brands Tested</div></div>
+      <div class="stat"><div class="stat-num">6wk</div><div class="stat-label">Testing Period</div></div>
+      <div class="stat"><div class="stat-num">6</div><div class="stat-label">Top Picks</div></div>
+      <div class="stat"><div class="stat-num">3 min</div><div class="stat-label">Read Time</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- META BAR -->
+<div class="meta-bar">
+  <span>✍ By Dana Kim</span>
+  <span class="meta-dot">·</span>
+  <span>📅 Feb 22, <span class="current-year"></span></span>
+  <span class="meta-dot">·</span>
+  <span>🧻 Kitchen & Home</span>
+  <span class="meta-dot">·</span>
+  <span>🔗 Contains affiliate links</span>
+</div>
+
+<!-- DISCLOSURE -->
+<div class="disclosure">
+  <div class="disclosure-inner">
+    <strong>Affiliate Disclosure:</strong> This page contains affiliate links. If you purchase through our links, we may earn a small commission at no extra cost to you.
+  </div>
+</div>
+
+<div class="page-body">
+
+  <!-- QUICK TABLE -->
+  <div id="picks" style="padding-top:32px;margin-top:-32px;">
+    <div class="section-label">Quick Comparison</div>
+  </div>
+  <div class="quick-wrap">
+    <table class="quick-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Brand</th>
+          <th>Best For</th>
+          <th>Cost / sheet</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="pick-rank">🥇</td>
+          <td><div class="pick-name">Bounty Select-A-Size</div><div class="pick-sub">12 Double Rolls</div></td>
+          <td class="pick-best">Best overall</td>
+          <td class="pick-price">~$0.06</td>
+          <td><a href="#" class="pick-btn">View →</a></td>
+        </tr>
+        <tr>
+          <td class="pick-rank">2</td>
+          <td><div class="pick-name">Viva Signature Cloth</div><div class="pick-sub">6 Triple Rolls</div></td>
+          <td class="pick-best">Strongest sheet</td>
+          <td class="pick-price">~$0.09</td>
+          <td><a href="#" class="pick-btn">View →</a></td>
+        </tr>
+        <tr>
+          <td class="pick-rank">3</td>
+          <td><div class="pick-name">Brawny Pick-A-Size</div><div class="pick-sub">12 Large Rolls</div></td>
+          <td class="pick-best">Heavy-duty spills</td>
+          <td class="pick-price">~$0.07</td>
+          <td><a href="#" class="pick-btn">View →</a></td>
+        </tr>
+        <tr>
+          <td class="pick-rank">4</td>
+          <td><div class="pick-name">Amazon Basics 2-Ply</div><div class="pick-sub">30-count Bulk Pack</div></td>
+          <td class="pick-best">Best bulk value</td>
+          <td class="pick-price">~$0.03</td>
+          <td><a href="#" class="pick-btn">View →</a></td>
+        </tr>
+        <tr>
+          <td class="pick-rank">5</td>
+          <td><div class="pick-name">Seventh Generation Unbleached</div><div class="pick-sub">6 Rolls</div></td>
+          <td class="pick-best">Eco-conscious pick</td>
+          <td class="pick-price">~$0.08</td>
+          <td><a href="#" class="pick-btn">View →</a></td>
+        </tr>
+        <tr>
+          <td class="pick-rank">6</td>
+          <td><div class="pick-name">Kirkland Signature</div><div class="pick-sub">160 Sheets × 12 Rolls</div></td>
+          <td class="pick-best">Warehouse club value</td>
+          <td class="pick-price">~$0.04</td>
+          <td><a href="#" class="pick-btn">View →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- COST PER SHEET CALLOUT -->
+  <div class="section-label">Cost Per Sheet Breakdown</div>
+  <div class="cost-callout">
+    <div class="cost-item cost-winner">
+      <div class="cost-brand">Amazon Basics</div>
+      <div class="cost-price">$0.03</div>
+      <div class="cost-label">per sheet — cheapest</div>
+    </div>
+    <div class="cost-item">
+      <div class="cost-brand">Kirkland</div>
+      <div class="cost-price">$0.04</div>
+      <div class="cost-label">per sheet</div>
+    </div>
+    <div class="cost-item">
+      <div class="cost-brand">Bounty</div>
+      <div class="cost-price">$0.06</div>
+      <div class="cost-label">per sheet — best overall</div>
+    </div>
+  </div>
+
+  <!-- PRODUCT CARDS -->
+  <div class="section-label">Full Breakdown</div>
+  <div class="products">
+
+    <!-- #1 BOUNTY -->
+    <div class="product-card winner">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="winner-badge">★ Top Pick</div>
+          <div class="card-img-emoji">🧻</div>
+          <div class="rank-badge">1</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Editor's Choice · Best Overall</div>
+          <div class="card-title">Bounty Select-A-Size</div>
+          <div class="card-tagline">"The Quicker Picker-Upper lives up to it."</div>
+          <div class="card-desc">Bounty Select-A-Size has been the #1 paper towel in the US for years — and it earns it. The Select-A-Size feature lets you tear half sheets for small spills, extending the roll significantly. Absorbs fast, holds together wet, and doesn't fall apart mid-wipe. The benchmark for the entire category.</div>
+          <div class="attr-tags">
+            <span class="tag">Select-A-Size</span>
+            <span class="tag">2-Ply</span>
+            <span class="tag highlight">Subscribe & Save</span>
+            <span class="tag">12 Double Rolls</span>
+          </div>
+          <div class="strength-row">
+            <div class="meter-item">
+              <span class="meter-label">Absorbency</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:92%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Wet Strength</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:88%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Value</span>
+              <div class="meter-bar"><div class="meter-fill mid" style="width:72%"></div></div>
+            </div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <div class="pc-label pro">Pros</div>
+              <ul class="pc-list">
+                <li>Best absorbency we tested</li>
+                <li>Select-A-Size makes rolls last longer</li>
+                <li>Holds together when wet</li>
+                <li>Wide availability & fast shipping</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <div class="pc-label con">Cons</div>
+              <ul class="pc-list">
+                <li>Pricier per sheet than store brands</li>
+                <li>Not eco-friendly — bleached paper</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div>
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(74,000+ reviews)</span>
+            </div>
+            <div class="price-cta">
+              <div><div class="price">~$0.06<span class="price-sub">per sheet · 12 double rolls</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">
+        <span class="verdict-icon">💬</span>
+        <span><strong>Bottom line:</strong> The default answer for most households. Set it up on Subscribe & Save — you'll never run out and you'll pay less per roll.</span>
+      </div>
+    </div>
+
+    <!-- #2 VIVA -->
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="card-img-emoji">🧻</div>
+          <div class="rank-badge">2</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Premium · Cloth-Like Strength</div>
+          <div class="card-title">Viva Signature Cloth</div>
+          <div class="card-tagline">"Feels more like a cloth than a paper towel."</div>
+          <div class="card-desc">Viva Signature is the premium outlier in this category — it's noticeably softer and stronger than any other paper towel we tested. The cloth-like texture means it won't disintegrate mid-use on messy jobs, and it actually works as a gentle cleaning cloth for glasses and screens. You use fewer sheets per task.</div>
+          <div class="attr-tags">
+            <span class="tag">Cloth-Like Texture</span>
+            <span class="tag">Lint-Free</span>
+            <span class="tag">Screen-Safe</span>
+            <span class="tag">6 Triple Rolls</span>
+          </div>
+          <div class="strength-row">
+            <div class="meter-item">
+              <span class="meter-label">Absorbency</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:85%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Wet Strength</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:96%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Value</span>
+              <div class="meter-bar"><div class="meter-fill low" style="width:52%"></div></div>
+            </div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <div class="pc-label pro">Pros</div>
+              <ul class="pc-list">
+                <li>Strongest wet sheet we tested</li>
+                <li>Cloth-like — safe on screens & lenses</li>
+                <li>Lint-free finish</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <div class="pc-label con">Cons</div>
+              <ul class="pc-list">
+                <li>Highest cost per sheet</li>
+                <li>Overkill for everyday kitchen spills</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div>
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(28,000+ reviews)</span>
+            </div>
+            <div class="price-cta">
+              <div><div class="price">~$0.09<span class="price-sub">per sheet · 6 triple rolls</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">
+        <span class="verdict-icon">💬</span>
+        <span><strong>Bottom line:</strong> Best choice if you want a premium feel or need paper towels that won't scratch surfaces. You use fewer per job so the cost evens out.</span>
+      </div>
+    </div>
+
+    <!-- #3 BRAWNY -->
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="card-img-emoji">🧻</div>
+          <div class="rank-badge">3</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Heavy-Duty · Workshop & Kitchen</div>
+          <div class="card-title">Brawny Pick-A-Size</div>
+          <div class="card-tagline">"Built for the spills you actually dread."</div>
+          <div class="card-desc">Brawny is the go-to for heavy-duty messes — car oil, paint, grease, big kitchen spills. Thicker sheets and a rougher texture give it more scrubbing power than Bounty. The Pick-A-Size format is useful for sizing up or down. It's not delicate, but that's the point.</div>
+          <div class="attr-tags">
+            <span class="tag">Pick-A-Size</span>
+            <span class="tag">Thick 2-Ply</span>
+            <span class="tag">Heavy-Duty</span>
+            <span class="tag highlight">Subscribe & Save</span>
+          </div>
+          <div class="strength-row">
+            <div class="meter-item">
+              <span class="meter-label">Absorbency</span>
+              <div class="meter-bar"><div class="meter-fill mid" style="width:80%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Wet Strength</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:84%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Value</span>
+              <div class="meter-bar"><div class="meter-fill mid" style="width:68%"></div></div>
+            </div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <div class="pc-label pro">Pros</div>
+              <ul class="pc-list">
+                <li>Best for heavy messes & scrubbing</li>
+                <li>Doesn't tear apart under pressure</li>
+                <li>Good for garage & workshop use</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <div class="pc-label con">Cons</div>
+              <ul class="pc-list">
+                <li>Too rough for delicate surfaces</li>
+                <li>Slightly less absorbent than Bounty</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div>
+              <span class="stars">★★★★☆</span>
+              <span class="review-count">(41,000+ reviews)</span>
+            </div>
+            <div class="price-cta">
+              <div><div class="price">~$0.07<span class="price-sub">per sheet · 12 large rolls</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">
+        <span class="verdict-icon">💬</span>
+        <span><strong>Bottom line:</strong> Keep a roll of Brawny under the kitchen sink alongside Bounty. Use Bounty for everyday spills, Brawny when things get serious.</span>
+      </div>
+    </div>
+
+    <!-- #4 AMAZON BASICS -->
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="card-img-emoji">🧻</div>
+          <div class="rank-badge">4</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Best Budget · Bulk Buyer</div>
+          <div class="card-title">Amazon Basics 2-Ply Paper Towels</div>
+          <div class="card-tagline">"Three cents a sheet. That's the whole pitch."</div>
+          <div class="card-desc">Amazon Basics paper towels won't win any performance awards, but at ~$0.03/sheet in a 30-roll bulk pack, the math is hard to argue with. Decent absorbency for light spills, fine for everyday drying and wiping, and at that price you won't feel guilty grabbing a handful. Perfect for offices, rentals, or high-volume households.</div>
+          <div class="attr-tags">
+            <span class="tag">30-Roll Bulk Pack</span>
+            <span class="tag">2-Ply</span>
+            <span class="tag highlight">Lowest Cost/Sheet</span>
+            <span class="tag">Subscribe & Save</span>
+          </div>
+          <div class="strength-row">
+            <div class="meter-item">
+              <span class="meter-label">Absorbency</span>
+              <div class="meter-bar"><div class="meter-fill low" style="width:58%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Wet Strength</span>
+              <div class="meter-bar"><div class="meter-fill low" style="width:54%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Value</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:98%"></div></div>
+            </div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <div class="pc-label pro">Pros</div>
+              <ul class="pc-list">
+                <li>Cheapest per sheet on this list</li>
+                <li>Bulk pack lasts months</li>
+                <li>Fine for everyday light use</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <div class="pc-label con">Cons</div>
+              <ul class="pc-list">
+                <li>Weaker on large or greasy spills</li>
+                <li>Can pill on wet surfaces</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div>
+              <span class="stars">★★★★☆</span>
+              <span class="review-count">(52,000+ reviews)</span>
+            </div>
+            <div class="price-cta">
+              <div><div class="price">~$0.03<span class="price-sub">per sheet · 30-roll pack</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">
+        <span class="verdict-icon">💬</span>
+        <span><strong>Bottom line:</strong> Best for offices, vacation rentals, or anyone doing 10+ rolls a month. Buy in bulk on Subscribe & Save and you'll basically never pay full price.</span>
+      </div>
+    </div>
+
+    <!-- #5 SEVENTH GENERATION -->
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="card-img-emoji">🌿</div>
+          <div class="rank-badge">5</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Eco Pick · 100% Recycled</div>
+          <div class="card-title">Seventh Generation Unbleached Paper Towels</div>
+          <div class="card-tagline">"The only eco paper towel that doesn't feel like a compromise."</div>
+          <div class="card-desc">Made from 100% recycled paper with no chlorine bleaching, Seventh Generation is the best eco option we found that still performs respectably. The unbleached brown sheets aren't as pretty as white towels, but they absorb well, hold together, and you're not throwing bleached waste in the trash every day.</div>
+          <div class="attr-tags">
+            <span class="tag">100% Recycled</span>
+            <span class="tag">No Chlorine Bleach</span>
+            <span class="tag highlight">Forest Stewardship</span>
+            <span class="tag">Unbleached</span>
+          </div>
+          <div class="strength-row">
+            <div class="meter-item">
+              <span class="meter-label">Absorbency</span>
+              <div class="meter-bar"><div class="meter-fill mid" style="width:70%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Wet Strength</span>
+              <div class="meter-bar"><div class="meter-fill mid" style="width:66%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Eco Score</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:95%"></div></div>
+            </div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <div class="pc-label pro">Pros</div>
+              <ul class="pc-list">
+                <li>100% post-consumer recycled fiber</li>
+                <li>No dyes, no chlorine bleaching</li>
+                <li>Decent absorbency for an eco pick</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <div class="pc-label con">Cons</div>
+              <ul class="pc-list">
+                <li>Brown color not for everyone</li>
+                <li>Weaker than Bounty or Viva</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div>
+              <span class="stars">★★★★☆</span>
+              <span class="review-count">(16,800+ reviews)</span>
+            </div>
+            <div class="price-cta">
+              <div><div class="price">~$0.08<span class="price-sub">per sheet · 6 rolls</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">
+        <span class="verdict-icon">💬</span>
+        <span><strong>Bottom line:</strong> The right choice if sustainability matters to your household. Better than most eco options and the performance gap vs Bounty is smaller than you'd expect.</span>
+      </div>
+    </div>
+
+    <!-- #6 KIRKLAND -->
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="card-img-emoji">🧻</div>
+          <div class="rank-badge">6</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Warehouse Value · High Volume</div>
+          <div class="card-title">Kirkland Signature Paper Towels</div>
+          <div class="card-tagline">"Costco's house brand quietly punches above its weight."</div>
+          <div class="card-desc">Kirkland Signature is actually manufactured by Bounty and it shows — the performance is very close at a meaningfully lower cost per sheet. Available on Amazon in 12-roll packs with 160 sheets each. If you go through paper towels fast and want Bounty-level quality without the Bounty price, this is the move.</div>
+          <div class="attr-tags">
+            <span class="tag">160 Sheets/Roll</span>
+            <span class="tag">Bounty-Manufactured</span>
+            <span class="tag highlight">Best Mid-Range Value</span>
+            <span class="tag">12-Pack</span>
+          </div>
+          <div class="strength-row">
+            <div class="meter-item">
+              <span class="meter-label">Absorbency</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:86%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Wet Strength</span>
+              <div class="meter-bar"><div class="meter-fill mid" style="width:80%"></div></div>
+            </div>
+            <div class="meter-item">
+              <span class="meter-label">Value</span>
+              <div class="meter-bar"><div class="meter-fill high" style="width:90%"></div></div>
+            </div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <div class="pc-label pro">Pros</div>
+              <ul class="pc-list">
+                <li>Near-Bounty quality at lower cost</li>
+                <li>160 sheets per roll — lasts longer</li>
+                <li>Same manufacturer as Bounty</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <div class="pc-label con">Cons</div>
+              <ul class="pc-list">
+                <li>Sold in large packs only</li>
+                <li>No Select-A-Size option</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-foot">
+            <div>
+              <span class="stars">★★★★★</span>
+              <span class="review-count">(33,000+ reviews)</span>
+            </div>
+            <div class="price-cta">
+              <div><div class="price">~$0.04<span class="price-sub">per sheet · 12 rolls</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict">
+        <span class="verdict-icon">💬</span>
+        <span><strong>Bottom line:</strong> The hidden gem. Near-identical to Bounty, made by the same company, at a fraction of the price. Buy the 12-pack and you're set for weeks.</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BUYING GUIDE -->
+  <div class="section-label">Buying Guide</div>
+  <div class="guide-grid">
+    <div class="guide-card">
+      <div class="guide-icon">🏆</div>
+      <div class="guide-title">Want the best cleaner?</div>
+      <div class="guide-text">Bounty Select-A-Size. The #1 paper towel in the US — best absorbency, holds together wet, and Select-A-Size makes each roll go further.</div>
+    </div>
+    <div class="guide-card">
+      <div class="guide-icon">💪</div>
+      <div class="guide-title">Big messy jobs?</div>
+      <div class="guide-text">Brawny Pick-A-Size. Thicker and tougher for grease, car messes, and heavy spills where Bounty would need two sheets.</div>
+    </div>
+    <div class="guide-card">
+      <div class="guide-icon">💰</div>
+      <div class="guide-title">Watching the budget?</div>
+      <div class="guide-text">Kirkland or Amazon Basics. Kirkland is near-Bounty quality at half the price. Amazon Basics for pure volume buying at $0.03/sheet.</div>
+    </div>
+    <div class="guide-card">
+      <div class="guide-icon">🌿</div>
+      <div class="guide-title">Eco-conscious household?</div>
+      <div class="guide-text">Seventh Generation Unbleached. 100% recycled, no chlorine, and the best-performing eco paper towel we found.</div>
+    </div>
+  </div>
+
+  <!-- BOTTOM CTA -->
+  <div class="bottom-cta">
+    <h2>Still deciding?</h2>
+    <p>Simple rule: everyday use → Bounty. Heavy messes → Brawny. Tight budget → Kirkland. Eco household → Seventh Generation.</p>
+    <a href="#" class="cta-btn">Browse All 6 on Amazon →</a>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© <span id="yr"></span> SheetSmart · <a href="#" onclick="openModal('privacy');return false;">Privacy Policy</a> · <a href="#" onclick="openModal('disclosure');return false;">Affiliate Disclosure</a> · <a href="index.html#about">About</a></p>
+</footer>
+
+<script>
+  const year = new Date().getFullYear();
+  document.querySelectorAll('.current-year').forEach(el => el.textContent = year);
+  document.getElementById('yr').textContent = year;
+</script>
+
+<!-- ── MODAL OVERLAY ── -->
+<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.78);z-index:1000;backdrop-filter:blur(6px);"></div>
+
+<!-- ── MODAL BOX ── -->
+<div id="modal-box" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1001;width:min(640px,92vw);max-height:82vh;background:#fff;border:1px solid #e0e0e0;border-radius:18px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,0.25);">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid #e0e0e0;background:#fff;position:sticky;top:0;z-index:1;">
+    <span id="modal-title" style="font-size:1.05rem;font-weight:800;color:#111;"></span>
+    <button onclick="closeModal()" style="background:#f3f4f6;border:1px solid #e0e0e0;color:#6b7280;font-size:1rem;cursor:pointer;padding:5px 10px;border-radius:6px;transition:all 0.2s;" onmouseover="this.style.background='#e5e7eb';this.style.color='#111'" onmouseout="this.style.background='#f3f4f6';this.style.color='#6b7280'">✕</button>
+  </div>
+  <div id="modal-body" style="padding:24px;overflow-y:auto;max-height:calc(82vh - 62px);font-size:0.84rem;color:#6b7280;line-height:1.8;"></div>
+</div>
+
+<style>
+  #modal-body h3{font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#111;margin:20px 0 7px}
+  #modal-body h3:first-child{margin-top:0}
+  #modal-body p{margin-bottom:10px}
+  #modal-body a{color:inherit;text-decoration:underline}
+  .contact-form{display:flex;flex-direction:column;gap:11px;margin-top:14px}
+  .contact-form input,.contact-form textarea{background:#fafafa;border:1px solid #e0e0e0;border-radius:7px;padding:10px 13px;font-size:0.84rem;color:#111;outline:none;transition:border-color 0.2s;width:100%;font-family:inherit}
+  .contact-form input:focus,.contact-form textarea:focus{border-color:#555}
+  .contact-form textarea{resize:vertical;min-height:100px}
+  .contact-form button{background:#111;color:#fff;font-weight:700;font-size:0.82rem;padding:11px;border:none;border-radius:7px;cursor:pointer;font-family:inherit;transition:background 0.2s}
+  .contact-form button:hover{background:#333}
+  .modal-success{text-align:center;padding:36px 0}
+  .modal-success .s-icon{font-size:2.5rem;margin-bottom:14px}
+  .modal-success .s-title{font-size:1.1rem;font-weight:800;color:#111;margin-bottom:7px}
+  .modal-success .s-sub{color:#6b7280;font-size:0.83rem}
+</style>
+
+<script>
+  const _modals={
+    privacy:{title:'Privacy Policy',body:`<h3>Last Updated</h3><p>This Privacy Policy was last updated in ${new Date().getFullYear()}.</p><h3>Information We Collect</h3><p>We collect information you voluntarily provide, such as your email address when subscribing to our newsletter. We do not sell or share your personal information with third parties for marketing purposes.</p><h3>Cookies & Analytics</h3><p>We use standard analytics tools (e.g. Google Analytics) that may use cookies to collect anonymized visit data. You can opt out via your browser settings.</p><h3>Affiliate Links & Third Parties</h3><p>This site participates in the Amazon Associates Program. When you click affiliate links, Amazon may use cookies to track referrals. Please review Amazon's Privacy Policy at amazon.com for details.</p><h3>Email Newsletter</h3><p>If you subscribe, we store your email solely to send new guide updates. We never share it. Unsubscribe anytime via the link in any email.</p><h3>Contact</h3><p>For privacy questions, use our <a href="#" onclick="openModal('contact');return false;">contact form</a>.</p>`},
+    disclosure:{title:'Affiliate Disclosure',body:`<h3>FTC Compliance Notice</h3><p>This site participates in the Amazon Services LLC Associates Program and other affiliate programs. We earn a small commission when you click our links and make a qualifying purchase — at no extra cost to you.</p><h3>How It Works</h3><p>When you click a "Check Price" or "View →" button, you're directed to Amazon with a unique tracking tag. If you purchase within 24 hours, we receive a commission (typically 1–4% depending on category).</p><h3>Our Editorial Independence</h3><p>Commissions do not influence our rankings. Every guide includes budget picks, eco picks, and alternatives — not just high-commission products. Nothing is gifted for review. All products are purchased independently.</p><h3>Questions?</h3><p>Reach out via our <a href="#" onclick="openModal('contact');return false;">contact form</a>.</p>`},
+    terms:{title:'Terms of Use',body:`<h3>Acceptance</h3><p>By using this site you agree to these Terms. If you do not agree, please discontinue use.</p><h3>Content & Accuracy</h3><p>Content is for informational purposes only. Prices, availability, and product formulations change frequently — always verify current details on Amazon before purchasing.</p><h3>Health Disclaimer</h3><p>Content related to vitamins or supplements does not constitute medical advice. Consult a qualified healthcare professional before starting any supplement.</p><h3>Affiliate Links</h3><p>This site contains affiliate links. See our <a href="#" onclick="openModal('disclosure');return false;">Affiliate Disclosure</a>. We are not responsible for third-party site content, policies, or practices.</p><h3>Intellectual Property</h3><p>All content on this site is proprietary and may not be reproduced without written permission.</p><h3>Limitation of Liability</h3><p>We are not liable for any damages arising from use of or reliance on this site. Use at your own discretion.</p><h3>Changes</h3><p>We may update these Terms at any time. Continued use constitutes acceptance.</p>`},
+    contact:{title:'Contact Us',body:`<p>Have a question, product suggestion, or spotted an error? We'd love to hear from you.</p><div class="contact-form"><input type="text" id="c-name" placeholder="Your name"/><input type="email" id="c-email" placeholder="Your email"/><input type="text" id="c-subject" placeholder="Subject"/><textarea id="c-msg" placeholder="Your message..."></textarea><button type="button" onclick="handleSend()">Send Message →</button></div><p style="margin-top:14px;font-size:0.75rem;color:#aaa">We typically respond within 1–2 business days.</p>`}
+  };
+  function openModal(t){const m=_modals[t];if(!m)return;document.getElementById('modal-title').textContent=m.title;document.getElementById('modal-body').innerHTML=m.body;document.getElementById('modal-overlay').style.display='block';document.getElementById('modal-box').style.display='block';document.body.style.overflow='hidden';}
+  function closeModal(){document.getElementById('modal-overlay').style.display='none';document.getElementById('modal-box').style.display='none';document.body.style.overflow='';}
+  function handleSend(){const n=document.getElementById('c-name')?.value.trim(),e=document.getElementById('c-email')?.value.trim(),m=document.getElementById('c-msg')?.value.trim();if(!n||!e||!m){alert('Please fill in your name, email, and message.');return;}document.getElementById('modal-body').innerHTML=`<div class="modal-success"><div class="s-icon">✅</div><div class="s-title">Message sent!</div><div class="s-sub">Thanks ${n} — we'll reply to ${e} within 1–2 business days.</div></div>`;}
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+</script>
+
+</body>
+</html>

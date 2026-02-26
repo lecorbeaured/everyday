@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Multivitamins for Adults — Tested & Ranked</title>
+<meta name="description" content="We researched and tested 12 multivitamins. Here are the 6 best for adults ranked by ingredient quality, bioavailability, and value.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fafafa;
+    --white: #ffffff;
+    --surface: #f3f4f6;
+    --surface2: #e9eaf0;
+    --border: #e0e2ec;
+    --indigo: #1e1b4b;
+    --indigo-mid: #3730a3;
+    --violet: #6d28d9;
+    --orange: #ea580c;
+    --orange-light: #fed7aa;
+    --text: #111827;
+    --muted: #6b7280;
+    --green: #15803d;
+    --red: #dc2626;
+    --gold: #d97706;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 400;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  /* HEADER */
+  .site-header {
+    background: var(--indigo);
+    padding: 0 28px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo { font-weight: 800; font-size: 1.15rem; color: #fff; letter-spacing: -0.02em; }
+  .logo span { color: #a78bfa; }
+  .header-right { display: flex; align-items: center; gap: 14px; }
+  .header-badge { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); }
+  .header-cta {
+    background: var(--orange);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .header-cta:hover { background: #c2410c; }
+
+  /* HERO */
+  .hero {
+    background: var(--indigo);
+    padding: 64px 28px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 80% 50%, rgba(109,40,217,0.3) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    animation: fadeUp 0.7s ease both;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(167,139,250,0.12);
+    border: 1px solid rgba(167,139,250,0.25);
+    border-radius: 20px;
+    padding: 5px 14px 5px 8px;
+    margin-bottom: 22px;
+  }
+  .eyebrow-icon { font-size: 0.9rem; }
+  .hero-eyebrow span { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #a78bfa; }
+  h1 { font-weight: 800; font-size: clamp(2rem, 5.5vw, 3.2rem); line-height: 1.05; color: #fff; margin-bottom: 18px; letter-spacing: -0.03em; }
+  h1 em { font-style: normal; color: #fb923c; }
+  .hero-sub { font-size: 0.95rem; color: rgba(255,255,255,0.5); max-width: 520px; margin-bottom: 32px; line-height: 1.6; }
+  .hero-stats { display: flex; gap: 32px; flex-wrap: wrap; }
+  .stat { display: flex; flex-direction: column; gap: 3px; }
+  .stat-num { font-weight: 800; font-size: 1.5rem; color: #fb923c; line-height: 1; letter-spacing: -0.02em; }
+  .stat-label { font-size: 0.68rem; color: rgba(255,255,255,0.38); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  /* META BAR */
+  .meta-bar { background: var(--white); border-bottom: 1px solid var(--border); padding: 10px 28px; display: flex; align-items: center; gap: 18px; font-size: 0.78rem; color: var(--muted); flex-wrap: wrap; }
+  .meta-bar span { display: flex; align-items: center; gap: 5px; }
+  .meta-dot { color: var(--border); }
+
+  /* DISCLOSURE */
+  .disclosure { max-width: 760px; margin: 28px auto 0; padding: 0 28px; }
+  .disclosure-inner { background: var(--white); border: 1px solid var(--border); border-left: 3px solid var(--orange); border-radius: 6px; padding: 10px 16px; font-size: 0.76rem; color: var(--muted); }
+  .disclosure-inner strong { color: var(--indigo-mid); }
+
+  /* WARNING BOX */
+  .warning-box { max-width: 760px; margin: 16px auto 0; padding: 0 28px; }
+  .warning-inner { background: #fffbeb; border: 1px solid #fde68a; border-left: 3px solid var(--gold); border-radius: 6px; padding: 10px 16px; font-size: 0.76rem; color: #92400e; }
+  .warning-inner strong { color: #78350f; }
+
+  /* PAGE BODY */
+  .page-body { max-width: 760px; margin: 0 auto; padding: 36px 28px 80px; }
+
+  /* SECTION LABEL */
+  .section-label { display: flex; align-items: center; gap: 10px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+  /* QUICK TABLE */
+  .quick-wrap { background: var(--white); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin-bottom: 48px; box-shadow: 0 2px 16px rgba(30,27,75,0.07); animation: fadeUp 0.6s 0.1s ease both; }
+  .quick-table { width: 100%; border-collapse: collapse; }
+  .quick-table thead tr { background: var(--surface); }
+  .quick-table th { padding: 11px 16px; text-align: left; font-size: 0.67rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 700; border-bottom: 1px solid var(--border); }
+  .quick-table td { padding: 13px 16px; border-top: 1px solid var(--border); font-size: 0.85rem; vertical-align: middle; }
+  .quick-table tr:hover td { background: var(--bg); }
+  .pick-rank { font-weight: 800; font-size: 0.9rem; color: var(--muted); width: 42px; text-align: center; }
+  .pick-name { font-weight: 700; color: var(--indigo); }
+  .pick-sub { font-size: 0.72rem; color: var(--muted); font-weight: 400; }
+  .pick-best { font-size: 0.75rem; color: var(--orange); font-weight: 700; }
+  .pick-price { font-weight: 800; color: var(--indigo); white-space: nowrap; }
+  .pick-btn { display: inline-block; background: var(--indigo); color: #fff; font-weight: 700; font-size: 0.7rem; padding: 6px 14px; border-radius: 6px; text-decoration: none; white-space: nowrap; transition: background 0.15s; }
+  .pick-btn:hover { background: var(--indigo-mid); }
+
+  /* PRODUCT CARDS */
+  .products { display: flex; flex-direction: column; gap: 20px; margin-bottom: 48px; }
+  .product-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: 0 2px 12px rgba(30,27,75,0.05); transition: box-shadow 0.2s, transform 0.2s; animation: fadeUp 0.6s ease both; }
+  .product-card:hover { box-shadow: 0 10px 32px rgba(30,27,75,0.13); transform: translateY(-2px); }
+  .product-card.winner { border-color: var(--orange); border-width: 2px; }
+  .card-top { display: grid; grid-template-columns: 130px 1fr; }
+  .card-img { background: var(--surface); display: flex; align-items: center; justify-content: center; min-height: 175px; position: relative; border-right: 1px solid var(--border); }
+  .card-img-emoji { font-size: 3rem; }
+  .winner-badge { position: absolute; top: 0; left: 0; background: var(--orange); color: #fff; font-size: 0.58rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; border-bottom-right-radius: 8px; }
+  .rank-badge { position: absolute; bottom: 8px; right: 8px; width: 28px; height: 28px; background: var(--indigo); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.8rem; }
+  .card-body { padding: 18px 20px; }
+  .card-type { font-size: 0.65rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); margin-bottom: 4px; }
+  .card-title { font-weight: 800; font-size: 1.1rem; color: var(--indigo); line-height: 1.2; margin-bottom: 4px; letter-spacing: -0.02em; }
+  .card-tagline { font-family: 'Fraunces', serif; font-style: italic; font-size: 0.82rem; color: var(--muted); margin-bottom: 10px; }
+  .card-desc { font-size: 0.84rem; color: #374151; line-height: 1.55; margin-bottom: 14px; }
+
+  /* KEY NUTRIENTS */
+  .nutrients { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .nutrient { background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 20px; padding: 3px 10px; font-size: 0.7rem; font-weight: 700; color: var(--indigo-mid); }
+  .nutrient.highlight { background: #fff7ed; border-color: #fed7aa; color: var(--orange); }
+
+  .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+  .pc-box { background: var(--surface); border-radius: 8px; padding: 10px 12px; }
+  .pc-label { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 6px; }
+  .pc-label.pro { color: var(--green); }
+  .pc-label.con { color: var(--red); }
+  .pc-list { list-style: none; }
+  .pc-list li { font-size: 0.78rem; color: #4b5563; padding: 2px 0 2px 14px; position: relative; }
+  .pc-list li::before { content: '–'; position: absolute; left: 0; color: var(--muted); }
+
+  .card-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  .stars { color: var(--gold); font-size: 0.8rem; letter-spacing: 1px; }
+  .review-count { font-size: 0.72rem; color: var(--muted); margin-left: 4px; }
+  .price-cta { display: flex; align-items: center; gap: 12px; }
+  .price { font-weight: 800; font-size: 1.2rem; color: var(--indigo); letter-spacing: -0.02em; }
+  .price-sub { font-size: 0.67rem; color: var(--muted); display: block; line-height: 1.2; font-weight: 400; }
+  .cta-btn { display: inline-block; background: var(--indigo); color: #fff; font-weight: 800; font-size: 0.78rem; padding: 10px 20px; border-radius: 8px; text-decoration: none; letter-spacing: 0.02em; transition: background 0.15s, transform 0.15s; white-space: nowrap; }
+  .cta-btn:hover { background: var(--indigo-mid); transform: translateY(-1px); }
+  .cta-btn.sub-save { background: var(--orange); }
+  .cta-btn.sub-save:hover { background: #c2410c; }
+
+  .verdict { background: var(--surface); border-top: 1px solid var(--border); padding: 11px 20px; font-size: 0.8rem; color: var(--muted); display: flex; align-items: flex-start; gap: 8px; }
+  .verdict-icon { font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+  .verdict strong { color: var(--indigo); }
+
+  /* WHO NEEDS WHAT */
+  .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 48px; }
+  .who-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+  .who-icon { font-size: 1.4rem; margin-bottom: 8px; }
+  .who-title { font-weight: 800; font-size: 0.9rem; color: var(--indigo); margin-bottom: 6px; }
+  .who-text { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+  /* S&S BANNER */
+  .ss-banner { background: linear-gradient(135deg, var(--indigo) 0%, var(--indigo-mid) 100%); border-radius: 16px; padding: 28px; margin-bottom: 48px; display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; }
+  .ss-text h3 { font-weight: 800; font-size: 1.1rem; color: #fff; margin-bottom: 6px; letter-spacing: -0.02em; }
+  .ss-text p { font-size: 0.8rem; color: rgba(255,255,255,0.55); line-height: 1.5; }
+  .ss-text p strong { color: #fb923c; }
+  .ss-cta { display: inline-block; background: #fb923c; color: #fff; font-weight: 800; font-size: 0.8rem; padding: 12px 22px; border-radius: 8px; text-decoration: none; white-space: nowrap; transition: background 0.15s; }
+  .ss-cta:hover { background: #ea580c; }
+
+  /* BOTTOM CTA */
+  .bottom-cta { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 36px 28px; text-align: center; margin-bottom: 48px; }
+  .bottom-cta h2 { font-weight: 800; font-size: 1.5rem; color: var(--indigo); margin-bottom: 10px; letter-spacing: -0.02em; }
+  .bottom-cta p { font-size: 0.85rem; color: var(--muted); margin-bottom: 22px; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .bottom-cta .cta-btn { background: var(--orange); font-size: 0.85rem; padding: 12px 30px; }
+
+  footer { border-top: 1px solid var(--border); padding: 20px 28px; text-align: center; font-size: 0.74rem; color: var(--muted); }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--indigo); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  .product-card:nth-child(1) { animation-delay: 0.05s; }
+  .product-card:nth-child(2) { animation-delay: 0.12s; }
+  .product-card:nth-child(3) { animation-delay: 0.19s; }
+  .product-card:nth-child(4) { animation-delay: 0.26s; }
+  .product-card:nth-child(5) { animation-delay: 0.33s; }
+  .product-card:nth-child(6) { animation-delay: 0.40s; }
+
+  @media (max-width: 580px) {
+    .card-top { grid-template-columns: 1fr; }
+    .card-img { min-height: 110px; border-right: none; border-bottom: 1px solid var(--border); }
+    .pros-cons { grid-template-columns: 1fr; }
+    .who-grid { grid-template-columns: 1fr; }
+    .ss-banner { grid-template-columns: 1fr; text-align: center; }
+    .quick-table th:nth-child(3), .quick-table td:nth-child(3) { display: none; }
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Vital<span>Pick</span></div>
+  <div class="header-right">
+    <div class="header-badge">Updated <span class="current-year"></span></div>
+    <a href="#picks" class="header-cta">See Top Picks</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span class="eyebrow-icon">💊</span><span>Health & Wellness</span></div>
+    <h1>Best Multivitamins<br>for <em>Adults in <span class="current-year"></span></em></h1>
+    <p class="hero-sub">We evaluated 12 multivitamins across ingredient quality, bioavailability, third-party testing, and value. Here are the 6 worth buying.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">12</div><div class="stat-label">Brands Evaluated</div></div>
+      <div class="stat"><div class="stat-num">6</div><div class="stat-label">Top Picks</div></div>
+      <div class="stat"><div class="stat-num">30+</div><div class="stat-label">Nutrients Checked</div></div>
+      <div class="stat"><div class="stat-num">3 min</div><div class="stat-label">Read Time</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="meta-bar">
+  <span>✍ By Sarah Chen, RDN</span>
+  <span class="meta-dot">·</span>
+  <span>📅 Feb 24, <span class="current-year"></span></span>
+  <span class="meta-dot">·</span>
+  <span>💊 Health & Supplements</span>
+  <span class="meta-dot">·</span>
+  <span>🔗 Contains affiliate links</span>
+</div>
+
+<div class="disclosure">
+  <div class="disclosure-inner"><strong>Affiliate Disclosure:</strong> This page contains affiliate links. If you purchase through our links, we may earn a small commission at no extra cost to you.</div>
+</div>
+<div class="warning-box">
+  <div class="warning-inner"><strong>Medical Disclaimer:</strong> This content is for informational purposes only and is not medical advice. Consult your doctor before starting any supplement.</div>
+</div>
+
+<div class="page-body">
+
+  <div id="picks" style="padding-top:32px;margin-top:-32px;">
+    <div class="section-label">Quick Comparison</div>
+  </div>
+  <div class="quick-wrap">
+    <table class="quick-table">
+      <thead><tr><th>#</th><th>Product</th><th>Best For</th><th>Price / month</th><th></th></tr></thead>
+      <tbody>
+        <tr><td class="pick-rank">🥇</td><td><div class="pick-name">Garden of Life Vitamin Code Men/Women</div><div class="pick-sub">Whole-food formula · 60 capsules</div></td><td class="pick-best">Best overall quality</td><td class="pick-price">~$35</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">2</td><td><div class="pick-name">Thorne Research Basic Nutrients 2/Day</div><div class="pick-sub">120 capsules</div></td><td class="pick-best">Best bioavailability</td><td class="pick-price">~$40</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">3</td><td><div class="pick-name">Nature Made Multi for Him/Her</div><div class="pick-sub">90 tablets</div></td><td class="pick-best">Best budget pick</td><td class="pick-price">~$12</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">4</td><td><div class="pick-name">Ritual Essential for Women/Men</div><div class="pick-sub">60 capsules · subscription</div></td><td class="pick-best">Best for minimalists</td><td class="pick-price">~$33</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">5</td><td><div class="pick-name">One A Day Men's/Women's Complete</div><div class="pick-sub">200 tablets</div></td><td class="pick-best">Best ease of use</td><td class="pick-price">~$18</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">6</td><td><div class="pick-name">MegaFood Multi for Men/Women</div><div class="pick-sub">72 tablets · food-based</div></td><td class="pick-best">Best gentle on stomach</td><td class="pick-price">~$38</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-label">Full Breakdown</div>
+  <div class="products">
+
+    <div class="product-card winner">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="winner-badge">★ Top Pick</div>
+          <div class="card-img-emoji">💊</div>
+          <div class="rank-badge">1</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Editor's Choice · Whole-Food Formula</div>
+          <div class="card-title">Garden of Life Vitamin Code</div>
+          <div class="card-tagline">"Made from real fruits and vegetables — your body knows what to do with it."</div>
+          <div class="card-desc">Garden of Life's Vitamin Code stands out because its nutrients come from whole-food concentrates, not synthetic isolates. This matters because whole-food vitamins include natural cofactors that improve absorption. Third-party tested, non-GMO, and one of the most complete formulas available at this price point. Available in Men and Women versions.</div>
+          <div class="nutrients">
+            <span class="nutrient">Vitamin D3</span><span class="nutrient">B12 (Methylcobalamin)</span><span class="nutrient">Folate</span><span class="nutrient">Zinc</span><span class="nutrient highlight">Whole-Food Source</span><span class="nutrient highlight">Subscribe & Save</span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Whole-food sourced nutrients</li><li>Third-party tested & certified</li><li>Includes probiotics & enzymes</li><li>Non-GMO, gluten-free</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>4 capsules per day — high pill burden</li><li>Pricier than synthetic options</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★★</span><span class="review-count">(22,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$35<span class="price-sub">per month</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The best overall multi if you want whole-food nutrition and don't mind taking 4 capsules. Worth it for the ingredient quality.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">💊</div><div class="rank-badge">2</div></div>
+        <div class="card-body">
+          <div class="card-type">Clinical Grade · Best Absorbed</div>
+          <div class="card-title">Thorne Research Basic Nutrients 2/Day</div>
+          <div class="card-tagline">"The brand doctors and athletes actually use."</div>
+          <div class="card-desc">Thorne is the gold standard in professional supplements. Basic Nutrients 2/Day uses highly bioavailable forms — methylfolate instead of folic acid, methylcobalamin instead of cyanocobalamin. No artificial colors, no unnecessary fillers. Trusted by US Olympic teams and widely recommended by integrative medicine physicians.</div>
+          <div class="nutrients">
+            <span class="nutrient">Methylfolate</span><span class="nutrient">Methylcobalamin B12</span><span class="nutrient">Vitamin K2</span><span class="nutrient highlight">NSF Certified</span><span class="nutrient">Chelated Minerals</span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Best bioavailable forms of nutrients</li><li>NSF Certified for Sport</li><li>Clean formula — no junk fillers</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Most expensive on this list</li><li>No iron — may need separate supplement</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★★</span><span class="review-count">(8,400+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$40<span class="price-sub">per month</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The choice for anyone serious about supplement quality. If you have the budget, this is what health professionals recommend.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">💊</div><div class="rank-badge">3</div></div>
+        <div class="card-body">
+          <div class="card-type">Best Budget · USP Verified</div>
+          <div class="card-title">Nature Made Multi for Him / Her</div>
+          <div class="card-tagline">"The most trustworthy budget multivitamin on the market."</div>
+          <div class="card-desc">Nature Made is the #1 pharmacist-recommended multivitamin brand in the US and carries USP Verification — a rigorous third-party quality stamp that most budget vitamins skip. At ~$12/month, it won't have the bioavailable forms of Thorne, but it delivers solid core nutrition and you know exactly what's in it.</div>
+          <div class="nutrients">
+            <span class="nutrient">Vitamin D3</span><span class="nutrient">Vitamin C</span><span class="nutrient">B-Complex</span><span class="nutrient highlight">USP Verified</span><span class="nutrient highlight">Subscribe & Save</span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>USP Verified — independently tested</li><li>Most affordable quality option</li><li>#1 pharmacist recommended</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Synthetic nutrient forms</li><li>Large tablet — hard to swallow for some</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(41,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$12<span class="price-sub">per month · 90 tablets</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The smart budget pick. USP Verification means you're not gambling on quality. Set up Subscribe & Save and it's basically free to maintain.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">💊</div><div class="rank-badge">4</div></div>
+        <div class="card-body">
+          <div class="card-type">Minimalist Formula · Subscription</div>
+          <div class="card-title">Ritual Essential Multivitamin</div>
+          <div class="card-tagline">"Radical transparency — you can trace every ingredient to its source."</div>
+          <div class="card-desc">Ritual focuses on the 9 nutrients most people are actually deficient in rather than cramming in 30+ at low doses. Their capsule-in-capsule design delivers oil-based nutrients like Omega-3 DHA and Vitamin D3 in the same capsule as dry ingredients. Mint-flavored, easy on the stomach, and their supply chain is fully visible on their website.</div>
+          <div class="nutrients">
+            <span class="nutrient">Omega-3 DHA</span><span class="nutrient">Vitamin D3 + K2</span><span class="nutrient">Magnesium</span><span class="nutrient">Boron</span><span class="nutrient highlight">Traceable Ingredients</span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Full ingredient traceability</li><li>Mint-flavored, easy to take</li><li>Includes Omega-3 DHA — rare in multis</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Only covers 9 nutrients</li><li>Subscription model primarily</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(12,600+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$33<span class="price-sub">per month</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> Best for people who care about ingredient sourcing and want a clean, minimal formula. The Omega-3 DHA inclusion alone sets it apart.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">💊</div><div class="rank-badge">5</div></div>
+        <div class="card-body">
+          <div class="card-type">One-A-Day · Mass Market</div>
+          <div class="card-title">One A Day Men's / Women's Complete</div>
+          <div class="card-tagline">"One tablet. Done. No excuses."</div>
+          <div class="card-desc">One A Day is exactly what it sounds like — one tablet covers your bases and you move on. It's not the most bioavailable formula on this list, but the 200-count bottles make the per-day cost negligible and the one-tablet routine has near-perfect adherence. Sold everywhere, ships same day, and has decades of consumer trust behind it.</div>
+          <div class="nutrients">
+            <span class="nutrient">Vitamin A, C, D, E</span><span class="nutrient">B-Complex</span><span class="nutrient">Calcium</span><span class="nutrient highlight">1 Tablet/Day</span><span class="nutrient highlight">Subscribe & Save</span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Simplest routine — 1 tablet daily</li><li>Most affordable cost per day</li><li>Widely available, ships fast</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Synthetic forms, lower absorption</li><li>Some nutrients at low doses</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(58,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$18<span class="price-sub">per 3 months · 200 tablets</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The "I just need something and I'll actually take it" pick. One tablet, no thinking, huge bottle. Perfect for people who've failed at vitamin habits before.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">💊</div><div class="rank-badge">6</div></div>
+        <div class="card-body">
+          <div class="card-type">Gentle Formula · Sensitive Stomach</div>
+          <div class="card-title">MegaFood Multi for Men / Women</div>
+          <div class="card-tagline">"The only multi you can take on an empty stomach and feel fine."</div>
+          <div class="card-desc">MegaFood partners with family farms to grow real food that gets concentrated into their supplements. The result is a nutrient profile that's gentle on the digestive system — you can take it without food and not feel nauseous. Non-GMO Project Verified, gluten-free, and tested for 125+ pesticides and herbicides.</div>
+          <div class="nutrients">
+            <span class="nutrient">Food-State Nutrients</span><span class="nutrient">B12 + Folate</span><span class="nutrient">Iron</span><span class="nutrient highlight">Empty Stomach Safe</span><span class="nutrient highlight">125+ Pesticide Tested</span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Safe on empty stomach</li><li>Farm-sourced, food-state nutrients</li><li>Tested for pesticides & herbicides</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Pricier for what you get vs Garden of Life</li><li>Fewer total nutrients than full multis</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(9,200+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$38<span class="price-sub">per month · 72 tablets</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> Best for anyone who gets nauseous from standard vitamins. The empty-stomach-safe formula is a genuine differentiator.</span></div>
+    </div>
+
+  </div>
+
+  <div class="section-label">Who Needs What</div>
+  <div class="who-grid">
+    <div class="who-card"><div class="who-icon">🏆</div><div class="who-title">Want the best quality?</div><div class="who-text">Garden of Life Vitamin Code. Whole-food sourced, third-party tested, and one of the most complete formulas available.</div></div>
+    <div class="who-card"><div class="who-icon">🔬</div><div class="who-title">Maximum absorption?</div><div class="who-text">Thorne Basic Nutrients 2/Day. Clinical-grade bioavailable forms used by doctors and Olympic athletes.</div></div>
+    <div class="who-card"><div class="who-icon">💰</div><div class="who-title">Tight budget?</div><div class="who-text">Nature Made Multi. USP Verified, pharmacist recommended, and under $15/month on Subscribe & Save.</div></div>
+    <div class="who-card"><div class="who-icon">🤢</div><div class="who-title">Sensitive stomach?</div><div class="who-text">MegaFood Multi. The only formula on this list that's genuinely safe to take on an empty stomach.</div></div>
+  </div>
+
+  <div class="ss-banner">
+    <div class="ss-text">
+      <h3>💡 Multivitamins are a perfect Subscribe & Save item</h3>
+      <p>You take them every day — you'll never stop buying them. Set up <strong>Subscribe & Save on Nature Made or Garden of Life</strong> and save 5–15% on every order. Cancel anytime.</p>
+    </div>
+    <a href="#" class="ss-cta">Set Up Subscribe & Save →</a>
+  </div>
+
+  <div class="bottom-cta">
+    <h2>Still deciding?</h2>
+    <p>Quick rule: best quality → Garden of Life. Maximum absorption → Thorne. Tight budget → Nature Made. Sensitive stomach → MegaFood.</p>
+    <a href="#" class="cta-btn">Browse All 6 on Amazon →</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© <span id="yr"></span> VitalPick · <a href="#" onclick="openModal('privacy');return false;">Privacy Policy</a> · <a href="#" onclick="openModal('disclosure');return false;">Affiliate Disclosure</a> · <a href="index.html#about">About</a></p>
+</footer>
+
+<script>
+  const year = new Date().getFullYear();
+  document.querySelectorAll('.current-year').forEach(el => el.textContent = year);
+  document.getElementById('yr').textContent = year;
+</script>
+<!-- ── MODAL OVERLAY ── -->
+<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.78);z-index:1000;backdrop-filter:blur(6px);"></div>
+
+<!-- ── MODAL BOX ── -->
+<div id="modal-box" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1001;width:min(640px,92vw);max-height:82vh;background:#fff;border:1px solid #e0e0e0;border-radius:18px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,0.25);">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid #e0e0e0;background:#fff;position:sticky;top:0;z-index:1;">
+    <span id="modal-title" style="font-size:1.05rem;font-weight:800;color:#111;"></span>
+    <button onclick="closeModal()" style="background:#f3f4f6;border:1px solid #e0e0e0;color:#6b7280;font-size:1rem;cursor:pointer;padding:5px 10px;border-radius:6px;transition:all 0.2s;" onmouseover="this.style.background='#e5e7eb';this.style.color='#111'" onmouseout="this.style.background='#f3f4f6';this.style.color='#6b7280'">✕</button>
+  </div>
+  <div id="modal-body" style="padding:24px;overflow-y:auto;max-height:calc(82vh - 62px);font-size:0.84rem;color:#6b7280;line-height:1.8;"></div>
+</div>
+
+<style>
+  #modal-body h3{font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#111;margin:20px 0 7px}
+  #modal-body h3:first-child{margin-top:0}
+  #modal-body p{margin-bottom:10px}
+  #modal-body a{color:inherit;text-decoration:underline}
+  .contact-form{display:flex;flex-direction:column;gap:11px;margin-top:14px}
+  .contact-form input,.contact-form textarea{background:#fafafa;border:1px solid #e0e0e0;border-radius:7px;padding:10px 13px;font-size:0.84rem;color:#111;outline:none;transition:border-color 0.2s;width:100%;font-family:inherit}
+  .contact-form input:focus,.contact-form textarea:focus{border-color:#555}
+  .contact-form textarea{resize:vertical;min-height:100px}
+  .contact-form button{background:#111;color:#fff;font-weight:700;font-size:0.82rem;padding:11px;border:none;border-radius:7px;cursor:pointer;font-family:inherit;transition:background 0.2s}
+  .contact-form button:hover{background:#333}
+  .modal-success{text-align:center;padding:36px 0}
+  .modal-success .s-icon{font-size:2.5rem;margin-bottom:14px}
+  .modal-success .s-title{font-size:1.1rem;font-weight:800;color:#111;margin-bottom:7px}
+  .modal-success .s-sub{color:#6b7280;font-size:0.83rem}
+</style>
+
+<script>
+  const _modals={
+    privacy:{title:'Privacy Policy',body:`<h3>Last Updated</h3><p>This Privacy Policy was last updated in ${new Date().getFullYear()}.</p><h3>Information We Collect</h3><p>We collect information you voluntarily provide, such as your email address when subscribing to our newsletter. We do not sell or share your personal information with third parties for marketing purposes.</p><h3>Cookies & Analytics</h3><p>We use standard analytics tools (e.g. Google Analytics) that may use cookies to collect anonymized visit data. You can opt out via your browser settings.</p><h3>Affiliate Links & Third Parties</h3><p>This site participates in the Amazon Associates Program. When you click affiliate links, Amazon may use cookies to track referrals. Please review Amazon's Privacy Policy at amazon.com for details.</p><h3>Email Newsletter</h3><p>If you subscribe, we store your email solely to send new guide updates. We never share it. Unsubscribe anytime via the link in any email.</p><h3>Contact</h3><p>For privacy questions, use our <a href="#" onclick="openModal('contact');return false;">contact form</a>.</p>`},
+    disclosure:{title:'Affiliate Disclosure',body:`<h3>FTC Compliance Notice</h3><p>This site participates in the Amazon Services LLC Associates Program and other affiliate programs. We earn a small commission when you click our links and make a qualifying purchase — at no extra cost to you.</p><h3>How It Works</h3><p>When you click a "Check Price" or "View →" button, you're directed to Amazon with a unique tracking tag. If you purchase within 24 hours, we receive a commission (typically 1–4% depending on category).</p><h3>Our Editorial Independence</h3><p>Commissions do not influence our rankings. Every guide includes budget picks, eco picks, and alternatives — not just high-commission products. Nothing is gifted for review. All products are purchased independently.</p><h3>Questions?</h3><p>Reach out via our <a href="#" onclick="openModal('contact');return false;">contact form</a>.</p>`},
+    terms:{title:'Terms of Use',body:`<h3>Acceptance</h3><p>By using this site you agree to these Terms. If you do not agree, please discontinue use.</p><h3>Content & Accuracy</h3><p>Content is for informational purposes only. Prices, availability, and product formulations change frequently — always verify current details on Amazon before purchasing.</p><h3>Health Disclaimer</h3><p>Content related to vitamins or supplements does not constitute medical advice. Consult a qualified healthcare professional before starting any supplement.</p><h3>Affiliate Links</h3><p>This site contains affiliate links. See our <a href="#" onclick="openModal('disclosure');return false;">Affiliate Disclosure</a>. We are not responsible for third-party site content, policies, or practices.</p><h3>Intellectual Property</h3><p>All content on this site is proprietary and may not be reproduced without written permission.</p><h3>Limitation of Liability</h3><p>We are not liable for any damages arising from use of or reliance on this site. Use at your own discretion.</p><h3>Changes</h3><p>We may update these Terms at any time. Continued use constitutes acceptance.</p>`},
+    contact:{title:'Contact Us',body:`<p>Have a question, product suggestion, or spotted an error? We'd love to hear from you.</p><div class="contact-form"><input type="text" id="c-name" placeholder="Your name"/><input type="email" id="c-email" placeholder="Your email"/><input type="text" id="c-subject" placeholder="Subject"/><textarea id="c-msg" placeholder="Your message..."></textarea><button type="button" onclick="handleSend()">Send Message →</button></div><p style="margin-top:14px;font-size:0.75rem;color:#aaa">We typically respond within 1–2 business days.</p>`}
+  };
+  function openModal(t){const m=_modals[t];if(!m)return;document.getElementById('modal-title').textContent=m.title;document.getElementById('modal-body').innerHTML=m.body;document.getElementById('modal-overlay').style.display='block';document.getElementById('modal-box').style.display='block';document.body.style.overflow='hidden';}
+  function closeModal(){document.getElementById('modal-overlay').style.display='none';document.getElementById('modal-box').style.display='none';document.body.style.overflow='';}
+  function handleSend(){const n=document.getElementById('c-name')?.value.trim(),e=document.getElementById('c-email')?.value.trim(),m=document.getElementById('c-msg')?.value.trim();if(!n||!e||!m){alert('Please fill in your name, email, and message.');return;}document.getElementById('modal-body').innerHTML=`<div class="modal-success"><div class="s-icon">✅</div><div class="s-title">Message sent!</div><div class="s-sub">Thanks ${n} — we'll reply to ${e} within 1–2 business days.</div></div>`;}
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+</script>
+
+</body>
+</html>

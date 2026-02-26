@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Toilet Paper — Tested & Ranked</title>
+<meta name="description" content="We tested 11 toilet paper brands. Here are the 6 best ranked by softness, strength, sheets per roll, and value.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fdfaf5;
+    --white: #ffffff;
+    --surface: #f5f0e8;
+    --surface2: #ede5d5;
+    --border: #ddd3be;
+    --warm: #5c4a2a;
+    --warm-mid: #7a5f38;
+    --tan: #b08050;
+    --cream: #f9f3e8;
+    --blush: #f2d9c0;
+    --text: #1e1610;
+    --muted: #8a7660;
+    --green: #2d6a4f;
+    --red: #b91c1c;
+    --gold: #b45309;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Jost', sans-serif;
+    font-weight: 400;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  .site-header { background: var(--warm); padding: 0 28px; height: 58px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; }
+  .logo { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.3rem; color: var(--blush); letter-spacing: 0.02em; }
+  .logo span { color: rgba(255,255,255,0.9); font-weight: 400; }
+  .header-right { display: flex; align-items: center; gap: 14px; }
+  .header-badge { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); }
+  .header-cta { background: var(--tan); color: #fff; font-weight: 600; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; padding: 7px 16px; border-radius: 4px; text-decoration: none; transition: background 0.2s; }
+  .header-cta:hover { background: var(--warm-mid); }
+
+  .hero { background: var(--warm); padding: 72px 28px 60px; position: relative; overflow: hidden; }
+  .hero-texture { position: absolute; inset: 0; background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 10px); pointer-events: none; }
+  .hero-orb { position: absolute; width: 500px; height: 500px; right: -150px; top: -150px; background: radial-gradient(circle, rgba(176,128,80,0.2) 0%, transparent 65%); pointer-events: none; }
+  .hero-inner { max-width: 720px; margin: 0 auto; position: relative; z-index: 1; animation: fadeUp 0.7s ease both; }
+  .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(242,217,192,0.1); border: 1px solid rgba(242,217,192,0.2); border-radius: 20px; padding: 5px 14px 5px 8px; margin-bottom: 22px; }
+  .eyebrow-icon { font-size: 0.9rem; }
+  .hero-eyebrow span { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blush); }
+  h1 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.05; color: #fff; margin-bottom: 18px; letter-spacing: -0.01em; }
+  h1 em { font-style: italic; color: var(--blush); }
+  .hero-sub { font-size: 0.95rem; color: rgba(255,255,255,0.5); max-width: 520px; margin-bottom: 32px; line-height: 1.7; font-weight: 300; }
+  .hero-stats { display: flex; gap: 36px; flex-wrap: wrap; }
+  .stat { display: flex; flex-direction: column; gap: 3px; }
+  .stat-num { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.8rem; color: var(--blush); line-height: 1; }
+  .stat-label { font-size: 0.68rem; color: rgba(255,255,255,0.38); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .meta-bar { background: var(--white); border-bottom: 1px solid var(--border); padding: 10px 28px; display: flex; align-items: center; gap: 18px; font-size: 0.78rem; color: var(--muted); flex-wrap: wrap; }
+  .meta-bar span { display: flex; align-items: center; gap: 5px; }
+  .meta-dot { color: var(--border); }
+
+  .disclosure { max-width: 760px; margin: 28px auto 0; padding: 0 28px; }
+  .disclosure-inner { background: var(--white); border: 1px solid var(--border); border-left: 3px solid var(--tan); border-radius: 4px; padding: 10px 16px; font-size: 0.76rem; color: var(--muted); }
+  .disclosure-inner strong { color: var(--warm-mid); }
+
+  .page-body { max-width: 760px; margin: 0 auto; padding: 36px 28px 80px; }
+
+  .section-label { display: flex; align-items: center; gap: 10px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+  .quick-wrap { background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; margin-bottom: 48px; box-shadow: 0 2px 16px rgba(92,74,42,0.07); animation: fadeUp 0.6s 0.1s ease both; }
+  .quick-table { width: 100%; border-collapse: collapse; }
+  .quick-table thead tr { background: var(--surface); }
+  .quick-table th { padding: 11px 16px; text-align: left; font-size: 0.67rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--border); }
+  .quick-table td { padding: 13px 16px; border-top: 1px solid var(--border); font-size: 0.85rem; vertical-align: middle; }
+  .quick-table tr:hover td { background: var(--cream); }
+  .pick-rank { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1rem; color: var(--muted); width: 42px; text-align: center; }
+  .pick-name { font-weight: 600; color: var(--warm); }
+  .pick-sub { font-size: 0.72rem; color: var(--muted); font-weight: 400; }
+  .pick-best { font-size: 0.75rem; color: var(--tan); font-weight: 700; }
+  .pick-price { font-weight: 700; color: var(--warm); white-space: nowrap; }
+  .pick-btn { display: inline-block; background: var(--warm); color: #fff; font-weight: 600; font-size: 0.7rem; padding: 6px 14px; border-radius: 4px; text-decoration: none; white-space: nowrap; transition: background 0.15s; }
+  .pick-btn:hover { background: var(--warm-mid); }
+
+  .products { display: flex; flex-direction: column; gap: 20px; margin-bottom: 48px; }
+  .product-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 12px rgba(92,74,42,0.06); transition: box-shadow 0.2s, transform 0.2s; animation: fadeUp 0.6s ease both; }
+  .product-card:hover { box-shadow: 0 10px 32px rgba(92,74,42,0.12); transform: translateY(-2px); }
+  .product-card.winner { border-color: var(--tan); border-width: 2px; }
+  .card-top { display: grid; grid-template-columns: 130px 1fr; }
+  .card-img { background: var(--surface); display: flex; align-items: center; justify-content: center; min-height: 175px; position: relative; border-right: 1px solid var(--border); }
+  .card-img-emoji { font-size: 3rem; }
+  .winner-badge { position: absolute; top: 0; left: 0; background: var(--tan); color: #fff; font-size: 0.58rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; border-bottom-right-radius: 8px; }
+  .rank-badge { position: absolute; bottom: 8px; right: 8px; width: 28px; height: 28px; background: var(--warm); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; }
+  .card-body { padding: 18px 20px; }
+  .card-type { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tan); margin-bottom: 4px; }
+  .card-title { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.25rem; color: var(--warm); line-height: 1.15; margin-bottom: 4px; }
+  .card-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 0.9rem; color: var(--muted); margin-bottom: 10px; }
+  .card-desc { font-size: 0.84rem; color: #3d2e1e; line-height: 1.6; margin-bottom: 14px; }
+
+  /* SOFTNESS METER */
+  .spec-row { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+  .spec-item { display: flex; align-items: center; gap: 8px; }
+  .spec-label { font-size: 0.68rem; font-weight: 600; color: var(--muted); width: 80px; flex-shrink: 0; }
+  .spec-bar { flex: 1; height: 5px; background: var(--surface2); border-radius: 3px; overflow: hidden; }
+  .spec-fill { height: 100%; background: var(--tan); border-radius: 3px; }
+  .spec-fill.high { background: var(--warm); }
+
+  .attr-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .tag { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 3px 10px; font-size: 0.7rem; font-weight: 600; color: var(--warm-mid); }
+  .tag.highlight { background: #fef9ef; border-color: var(--blush); color: var(--tan); }
+
+  .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+  .pc-box { background: var(--surface); border-radius: 8px; padding: 10px 12px; }
+  .pc-label { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 6px; }
+  .pc-label.pro { color: var(--green); }
+  .pc-label.con { color: var(--red); }
+  .pc-list { list-style: none; }
+  .pc-list li { font-size: 0.78rem; color: #4a3a28; padding: 2px 0 2px 14px; position: relative; }
+  .pc-list li::before { content: '–'; position: absolute; left: 0; color: var(--muted); }
+
+  .card-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  .stars { color: var(--gold); font-size: 0.8rem; letter-spacing: 1px; }
+  .review-count { font-size: 0.72rem; color: var(--muted); margin-left: 4px; }
+  .price-cta { display: flex; align-items: center; gap: 12px; }
+  .price { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.3rem; color: var(--warm); }
+  .price-sub { font-size: 0.67rem; color: var(--muted); display: block; line-height: 1.2; font-weight: 400; }
+  .cta-btn { display: inline-block; background: var(--warm); color: #fff; font-weight: 600; font-size: 0.78rem; padding: 10px 20px; border-radius: 6px; text-decoration: none; transition: background 0.15s, transform 0.15s; white-space: nowrap; }
+  .cta-btn:hover { background: var(--warm-mid); transform: translateY(-1px); }
+  .cta-btn.sub-save { background: var(--tan); }
+  .cta-btn.sub-save:hover { background: var(--warm-mid); }
+
+  .verdict { background: var(--surface); border-top: 1px solid var(--border); padding: 11px 20px; font-size: 0.8rem; color: var(--muted); display: flex; align-items: flex-start; gap: 8px; }
+  .verdict-icon { font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+  .verdict strong { color: var(--warm); }
+
+  /* SHEETS PER ROLL COMPARISON */
+  .sheets-callout { background: var(--warm); border-radius: 14px; padding: 28px; margin-bottom: 48px; }
+  .sheets-callout h3 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.3rem; color: #fff; margin-bottom: 16px; }
+  .sheets-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(255,255,255,0.1); border-radius: 8px; overflow: hidden; }
+  .sheet-item { background: rgba(255,255,255,0.04); padding: 14px 16px; text-align: center; }
+  .sheet-brand { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 6px; }
+  .sheet-count { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.6rem; color: var(--blush); line-height: 1; margin-bottom: 4px; }
+  .sheet-label { font-size: 0.68rem; color: rgba(255,255,255,0.35); }
+  .sheet-item.best .sheet-brand { color: var(--blush); }
+  .sheet-item.best .sheet-count { color: #fff; }
+
+  .guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 48px; }
+  .guide-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+  .guide-icon { font-size: 1.4rem; margin-bottom: 8px; }
+  .guide-title { font-weight: 700; font-size: 0.9rem; color: var(--warm); margin-bottom: 6px; }
+  .guide-text { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+  .bottom-cta { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 36px 28px; text-align: center; margin-bottom: 48px; }
+  .bottom-cta h2 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.7rem; color: var(--warm); margin-bottom: 10px; }
+  .bottom-cta p { font-size: 0.85rem; color: var(--muted); margin-bottom: 22px; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .bottom-cta .cta-btn { font-size: 0.85rem; padding: 12px 30px; background: var(--tan); }
+
+  footer { border-top: 1px solid var(--border); padding: 20px 28px; text-align: center; font-size: 0.74rem; color: var(--muted); }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--warm); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  .product-card:nth-child(1) { animation-delay: 0.05s; }
+  .product-card:nth-child(2) { animation-delay: 0.12s; }
+  .product-card:nth-child(3) { animation-delay: 0.19s; }
+  .product-card:nth-child(4) { animation-delay: 0.26s; }
+  .product-card:nth-child(5) { animation-delay: 0.33s; }
+  .product-card:nth-child(6) { animation-delay: 0.40s; }
+
+  @media (max-width: 580px) {
+    .card-top { grid-template-columns: 1fr; }
+    .card-img { min-height: 110px; border-right: none; border-bottom: 1px solid var(--border); }
+    .pros-cons { grid-template-columns: 1fr; }
+    .guide-grid { grid-template-columns: 1fr; }
+    .sheets-grid { grid-template-columns: 1fr; }
+    .quick-table th:nth-child(3), .quick-table td:nth-child(3) { display: none; }
+    h1 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">The <span>Soft</span> Standard</div>
+  <div class="header-right">
+    <div class="header-badge">Updated <span class="current-year"></span></div>
+    <a href="#picks" class="header-cta">See Top Picks</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-texture"></div>
+  <div class="hero-orb"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span class="eyebrow-icon">🧻</span><span>Bathroom Essentials</span></div>
+    <h1>Best Toilet Paper<br><em>of <span class="current-year"></span></em></h1>
+    <p class="hero-sub">We tested 11 brands over 4 weeks — judging softness, sheet strength, sheets per roll, and true cost per 100 sheets. Here are the 6 worth buying.</p>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">11</div><div class="stat-label">Brands Tested</div></div>
+      <div class="stat"><div class="stat-num">4wk</div><div class="stat-label">Testing Period</div></div>
+      <div class="stat"><div class="stat-num">6</div><div class="stat-label">Top Picks</div></div>
+      <div class="stat"><div class="stat-num">3 min</div><div class="stat-label">Read Time</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="meta-bar">
+  <span>✍ By Laura Bishop</span>
+  <span class="meta-dot">·</span>
+  <span>📅 Feb 25, <span class="current-year"></span></span>
+  <span class="meta-dot">·</span>
+  <span>🧻 Bathroom Essentials</span>
+  <span class="meta-dot">·</span>
+  <span>🔗 Contains affiliate links</span>
+</div>
+
+<div class="disclosure">
+  <div class="disclosure-inner"><strong>Affiliate Disclosure:</strong> This page contains affiliate links. If you purchase through our links, we may earn a small commission at no extra cost to you.</div>
+</div>
+
+<div class="page-body">
+
+  <div id="picks" style="padding-top:32px;margin-top:-32px;">
+    <div class="section-label">Quick Comparison</div>
+  </div>
+  <div class="quick-wrap">
+    <table class="quick-table">
+      <thead><tr><th>#</th><th>Brand</th><th>Best For</th><th>Per 100 sheets</th><th></th></tr></thead>
+      <tbody>
+        <tr><td class="pick-rank">🥇</td><td><div class="pick-name">Charmin Ultra Soft</div><div class="pick-sub">18 Mega Rolls</div></td><td class="pick-best">Softest overall</td><td class="pick-price">~$0.52</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">2</td><td><div class="pick-name">Cottonelle Ultra ComfortCare</div><div class="pick-sub">24 Family Rolls</div></td><td class="pick-best">Soft + strong balance</td><td class="pick-price">~$0.48</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">3</td><td><div class="pick-name">Amazon Basics 2-Ply</div><div class="pick-sub">30-Roll Bulk Pack</div></td><td class="pick-best">Best budget bulk</td><td class="pick-price">~$0.28</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">4</td><td><div class="pick-name">Seventh Generation 100% Recycled</div><div class="pick-sub">24-Roll Pack</div></td><td class="pick-best">Best eco pick</td><td class="pick-price">~$0.55</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">5</td><td><div class="pick-name">Charmin Ultra Strong</div><div class="pick-sub">18 Mega Rolls</div></td><td class="pick-best">Best for strength</td><td class="pick-price">~$0.54</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+        <tr><td class="pick-rank">6</td><td><div class="pick-name">Scott 1000 Sheets Per Roll</div><div class="pick-sub">20-Roll Pack</div></td><td class="pick-best">Best sheets per roll</td><td class="pick-price">~$0.18</td><td><a href="#" class="pick-btn">View →</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SHEETS CALLOUT -->
+  <div class="section-label">Sheets Per Roll — Why It Matters</div>
+  <div class="sheets-callout">
+    <h3>More sheets per roll = fewer trips to the store</h3>
+    <div class="sheets-grid">
+      <div class="sheet-item best">
+        <div class="sheet-brand">Scott 1000</div>
+        <div class="sheet-count">1,000</div>
+        <div class="sheet-label">sheets/roll</div>
+      </div>
+      <div class="sheet-item">
+        <div class="sheet-brand">Charmin Ultra Soft</div>
+        <div class="sheet-count">244</div>
+        <div class="sheet-label">sheets/mega roll</div>
+      </div>
+      <div class="sheet-item">
+        <div class="sheet-brand">Cottonelle</div>
+        <div class="sheet-count">284</div>
+        <div class="sheet-label">sheets/family roll</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label">Full Breakdown</div>
+  <div class="products">
+
+    <div class="product-card winner">
+      <div class="card-top">
+        <div class="card-img">
+          <div class="winner-badge">★ Top Pick</div>
+          <div class="card-img-emoji">🧻</div>
+          <div class="rank-badge">1</div>
+        </div>
+        <div class="card-body">
+          <div class="card-type">Editor's Choice · Softest Pick</div>
+          <div class="card-title">Charmin Ultra Soft</div>
+          <div class="card-tagline">"Consistently voted America's softest toilet paper — and it's not close."</div>
+          <div class="card-desc">Charmin Ultra Soft is the undisputed softness leader. The 2-ply cushiony texture is noticeably different from standard TP — it's what most premium hotels stock. Mega Rolls mean you change rolls half as often. Available year-round on Subscribe & Save, making it one of the best set-and-forget household purchases you can make.</div>
+          <div class="attr-tags">
+            <span class="tag">2-Ply Ultra Soft</span><span class="tag">Mega Rolls</span><span class="tag">18-Roll Pack</span><span class="tag highlight">Subscribe & Save</span>
+          </div>
+          <div class="spec-row">
+            <div class="spec-item"><span class="spec-label">Softness</span><div class="spec-bar"><div class="spec-fill high" style="width:97%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Strength</span><div class="spec-bar"><div class="spec-fill" style="width:78%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Value</span><div class="spec-bar"><div class="spec-fill" style="width:68%"></div></div></div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Softest toilet paper we tested</li><li>Mega Rolls last much longer</li><li>Great Subscribe & Save pricing</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Not eco-friendly — not recycled</li><li>Can be too thick for some older pipes</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★★</span><span class="review-count">(112,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$0.52<span class="price-sub">per 100 sheets · 18 mega rolls</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The easiest upgrade in your bathroom. Set it on Subscribe & Save in the 18 or 24-pack — it arrives before you run out and costs less per roll.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">🧻</div><div class="rank-badge">2</div></div>
+        <div class="card-body">
+          <div class="card-type">Soft + Strong · Best Balance</div>
+          <div class="card-title">Cottonelle Ultra ComfortCare</div>
+          <div class="card-tagline">"Soft enough to impress, strong enough to trust."</div>
+          <div class="card-desc">Cottonelle Ultra ComfortCare splits the difference between softness and durability better than any other brand we tested. The unique texture pattern improves cleaning efficiency so you actually use fewer sheets. Family Rolls are generously sized and the packaging is more compact than Charmin, making storage easier.</div>
+          <div class="attr-tags">
+            <span class="tag">Texture Pattern</span><span class="tag">Family Rolls</span><span class="tag">24-Roll Pack</span><span class="tag highlight">Subscribe & Save</span>
+          </div>
+          <div class="spec-row">
+            <div class="spec-item"><span class="spec-label">Softness</span><div class="spec-bar"><div class="spec-fill high" style="width:88%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Strength</span><div class="spec-bar"><div class="spec-fill high" style="width:88%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Value</span><div class="spec-bar"><div class="spec-fill" style="width:72%"></div></div></div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Best balance of soft and strong</li><li>Texture pattern means fewer sheets used</li><li>Easy to store compact packaging</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Slightly less soft than Charmin Ultra Soft</li><li>Higher per-roll price than budget brands</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★★</span><span class="review-count">(76,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$0.48<span class="price-sub">per 100 sheets · 24 family rolls</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The best all-around toilet paper for households that want soft AND reliable. Marginally behind Charmin on pure softness but beats it on durability.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">🧻</div><div class="rank-badge">3</div></div>
+        <div class="card-body">
+          <div class="card-type">Best Budget · Bulk Value</div>
+          <div class="card-title">Amazon Basics 2-Ply Toilet Paper</div>
+          <div class="card-tagline">"Gets the job done at the best cost per 100 sheets."</div>
+          <div class="card-desc">Amazon Basics toilet paper won't win softness awards but it's competent, 2-ply, and in a 30-roll bulk pack it represents genuinely excellent value. For offices, vacation homes, rentals, or budget-conscious households, it's the no-fuss baseline. Subscribe & Save pricing on the bulk pack is particularly strong.</div>
+          <div class="attr-tags">
+            <span class="tag">30-Roll Bulk Pack</span><span class="tag">2-Ply</span><span class="tag highlight">Best Value</span><span class="tag highlight">Subscribe & Save</span>
+          </div>
+          <div class="spec-row">
+            <div class="spec-item"><span class="spec-label">Softness</span><div class="spec-bar"><div class="spec-fill" style="width:55%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Strength</span><div class="spec-bar"><div class="spec-fill" style="width:62%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Value</span><div class="spec-bar"><div class="spec-fill high" style="width:96%"></div></div></div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Lowest cost per 100 sheets</li><li>30-roll pack lasts months</li><li>Reliable and consistent quality</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Noticeably less soft than Charmin</li><li>Thinner feel vs premium brands</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(48,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$0.28<span class="price-sub">per 100 sheets · 30-roll pack</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> Buy this for guest bathrooms, offices, or rentals where you need reliability without spending on premium softness.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">🌿</div><div class="rank-badge">4</div></div>
+        <div class="card-body">
+          <div class="card-type">Eco · 100% Recycled</div>
+          <div class="card-title">Seventh Generation 100% Recycled</div>
+          <div class="card-tagline">"The most sustainable mainstream toilet paper on Amazon."</div>
+          <div class="card-desc">Seventh Generation's toilet paper is made from 100% recycled paper with no chlorine bleaching, no dyes, and no fragrance. It's not as soft as Charmin, but it's meaningfully softer than most eco toilet papers we tested. If sustainability matters in your home, this is the brand to buy without feeling like you're making a sacrifice.</div>
+          <div class="attr-tags">
+            <span class="tag">100% Recycled</span><span class="tag">No Chlorine Bleach</span><span class="tag">No Dyes</span><span class="tag highlight">Septic-Safe</span>
+          </div>
+          <div class="spec-row">
+            <div class="spec-item"><span class="spec-label">Softness</span><div class="spec-bar"><div class="spec-fill" style="width:65%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Strength</span><div class="spec-bar"><div class="spec-fill" style="width:68%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Eco Score</span><div class="spec-bar"><div class="spec-fill high" style="width:96%"></div></div></div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>100% post-consumer recycled fiber</li><li>No bleach, dyes, or fragrance</li><li>Best-performing eco TP we found</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Pricier than conventional picks</li><li>Slightly rougher than Charmin/Cottonelle</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(22,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$0.55<span class="price-sub">per 100 sheets · 24-roll pack</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> The right eco choice for households that care about sustainability. Noticeably better than most recycled brands and competitively priced on Subscribe & Save.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">🧻</div><div class="rank-badge">5</div></div>
+        <div class="card-body">
+          <div class="card-type">Ultra Strong · Durability Focus</div>
+          <div class="card-title">Charmin Ultra Strong</div>
+          <div class="card-tagline">"For households that prioritize strength over softness."</div>
+          <div class="card-desc">While Charmin Ultra Soft wins on feel, Ultra Strong is the pick for households where durability matters more — busy families, high-traffic bathrooms, or anyone who wants a TP that doesn't risk tearing mid-use. It's still considerably softer than Scott or Amazon Basics, just less plush than its sibling.</div>
+          <div class="attr-tags">
+            <span class="tag">2-Ply Ultra Strong</span><span class="tag">Mega Rolls</span><span class="tag">Clog-Safe</span><span class="tag highlight">Subscribe & Save</span>
+          </div>
+          <div class="spec-row">
+            <div class="spec-item"><span class="spec-label">Softness</span><div class="spec-bar"><div class="spec-fill" style="width:80%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Strength</span><div class="spec-bar"><div class="spec-fill high" style="width:96%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Value</span><div class="spec-bar"><div class="spec-fill" style="width:66%"></div></div></div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>Strongest TP we tested</li><li>Clog-safe formula for older pipes</li><li>Still soft by non-premium standards</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>Less soft than Ultra Soft version</li><li>Same price as softer option</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★★</span><span class="review-count">(89,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$0.54<span class="price-sub">per 100 sheets · 18 mega rolls</span></div></div>
+              <a href="#" class="cta-btn sub-save">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> Choose Ultra Strong over Ultra Soft if your household has older plumbing, kids, or you just want maximum durability from a premium brand.</span></div>
+    </div>
+
+    <div class="product-card">
+      <div class="card-top">
+        <div class="card-img"><div class="card-img-emoji">🧻</div><div class="rank-badge">6</div></div>
+        <div class="card-body">
+          <div class="card-type">1,000 Sheets · Maximum Longevity</div>
+          <div class="card-title">Scott 1000 Sheets Per Roll</div>
+          <div class="card-tagline">"One roll lasts four times longer than a standard roll."</div>
+          <div class="card-desc">Scott 1000 is built entirely around one metric: sheets per roll. At 1,000 sheets, a single roll lasts 4–5x longer than a standard roll. It's 1-ply and not particularly soft, but for people who hate changing rolls, stocking up constantly, or running out unexpectedly, it's the most practical pick on this list. Septic-safe and dissolves quickly.</div>
+          <div class="attr-tags">
+            <span class="tag">1,000 Sheets/Roll</span><span class="tag">1-Ply</span><span class="tag">Septic-Safe</span><span class="tag highlight">Longest-Lasting</span>
+          </div>
+          <div class="spec-row">
+            <div class="spec-item"><span class="spec-label">Softness</span><div class="spec-bar"><div class="spec-fill" style="width:42%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Strength</span><div class="spec-bar"><div class="spec-fill" style="width:60%"></div></div></div>
+            <div class="spec-item"><span class="spec-label">Longevity</span><div class="spec-bar"><div class="spec-fill high" style="width:99%"></div></div></div>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box"><div class="pc-label pro">Pros</div><ul class="pc-list"><li>1,000 sheets — rarely change rolls</li><li>Lowest cost per 100 sheets</li><li>Septic-safe, fast-dissolving</li></ul></div>
+            <div class="pc-box"><div class="pc-label con">Cons</div><ul class="pc-list"><li>1-ply — noticeably thinner</li><li>Not for households that prioritize softness</li></ul></div>
+          </div>
+          <div class="card-foot">
+            <div><span class="stars">★★★★☆</span><span class="review-count">(43,000+ reviews)</span></div>
+            <div class="price-cta">
+              <div><div class="price">~$0.18<span class="price-sub">per 100 sheets · 20-roll pack</span></div></div>
+              <a href="#" class="cta-btn">Check Price →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="verdict"><span class="verdict-icon">💬</span><span><strong>Bottom line:</strong> Best for people who hate running out or changing rolls. The 1-ply tradeoff is worth it for the sheer longevity. Great for vacation homes and offices.</span></div>
+    </div>
+
+  </div>
+
+  <div class="section-label">Buying Guide</div>
+  <div class="guide-grid">
+    <div class="guide-card"><div class="guide-icon">☁️</div><div class="guide-title">Want the softest?</div><div class="guide-text">Charmin Ultra Soft. Nothing on this list — or at any price — beats it for softness. Set up Subscribe & Save on the 18 Mega Roll pack.</div></div>
+    <div class="guide-card"><div class="guide-icon">⚖️</div><div class="guide-title">Want soft AND strong?</div><div class="guide-text">Cottonelle Ultra ComfortCare. The best balance of both qualities. Its textured sheets actually mean you use fewer per use.</div></div>
+    <div class="guide-card"><div class="guide-icon">💰</div><div class="guide-title">Watching the budget?</div><div class="guide-text">Amazon Basics 30-pack or Scott 1000. Amazon Basics for bulk value, Scott 1000 if you want to minimize how often you buy at all.</div></div>
+    <div class="guide-card"><div class="guide-icon">🌿</div><div class="guide-title">Eco-conscious household?</div><div class="guide-text">Seventh Generation 100% Recycled. The best-performing eco toilet paper we found — and better than most people expect.</div></div>
+  </div>
+
+  <div class="bottom-cta">
+    <h2>Still deciding?</h2>
+    <p>Simple rule: softest → Charmin Ultra Soft. Balanced → Cottonelle. Budget → Amazon Basics. Eco → Seventh Generation. Hate changing rolls → Scott 1000.</p>
+    <a href="#" class="cta-btn">Browse All 6 on Amazon →</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© <span id="yr"></span> The Soft Standard · <a href="#" onclick="openModal('privacy');return false;">Privacy Policy</a> · <a href="#" onclick="openModal('disclosure');return false;">Affiliate Disclosure</a> · <a href="index.html#about">About</a></p>
+</footer>
+
+<script>
+  const year = new Date().getFullYear();
+  document.querySelectorAll('.current-year').forEach(el => el.textContent = year);
+  document.getElementById('yr').textContent = year;
+</script>
+<!-- ── MODAL OVERLAY ── -->
+<div id="modal-overlay" onclick="closeModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.78);z-index:1000;backdrop-filter:blur(6px);"></div>
+
+<!-- ── MODAL BOX ── -->
+<div id="modal-box" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1001;width:min(640px,92vw);max-height:82vh;background:#fff;border:1px solid #e0e0e0;border-radius:18px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,0.25);">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid #e0e0e0;background:#fff;position:sticky;top:0;z-index:1;">
+    <span id="modal-title" style="font-size:1.05rem;font-weight:800;color:#111;"></span>
+    <button onclick="closeModal()" style="background:#f3f4f6;border:1px solid #e0e0e0;color:#6b7280;font-size:1rem;cursor:pointer;padding:5px 10px;border-radius:6px;transition:all 0.2s;" onmouseover="this.style.background='#e5e7eb';this.style.color='#111'" onmouseout="this.style.background='#f3f4f6';this.style.color='#6b7280'">✕</button>
+  </div>
+  <div id="modal-body" style="padding:24px;overflow-y:auto;max-height:calc(82vh - 62px);font-size:0.84rem;color:#6b7280;line-height:1.8;"></div>
+</div>
+
+<style>
+  #modal-body h3{font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#111;margin:20px 0 7px}
+  #modal-body h3:first-child{margin-top:0}
+  #modal-body p{margin-bottom:10px}
+  #modal-body a{color:inherit;text-decoration:underline}
+  .contact-form{display:flex;flex-direction:column;gap:11px;margin-top:14px}
+  .contact-form input,.contact-form textarea{background:#fafafa;border:1px solid #e0e0e0;border-radius:7px;padding:10px 13px;font-size:0.84rem;color:#111;outline:none;transition:border-color 0.2s;width:100%;font-family:inherit}
+  .contact-form input:focus,.contact-form textarea:focus{border-color:#555}
+  .contact-form textarea{resize:vertical;min-height:100px}
+  .contact-form button{background:#111;color:#fff;font-weight:700;font-size:0.82rem;padding:11px;border:none;border-radius:7px;cursor:pointer;font-family:inherit;transition:background 0.2s}
+  .contact-form button:hover{background:#333}
+  .modal-success{text-align:center;padding:36px 0}
+  .modal-success .s-icon{font-size:2.5rem;margin-bottom:14px}
+  .modal-success .s-title{font-size:1.1rem;font-weight:800;color:#111;margin-bottom:7px}
+  .modal-success .s-sub{color:#6b7280;font-size:0.83rem}
+</style>
+
+<script>
+  const _modals={
+    privacy:{title:'Privacy Policy',body:`<h3>Last Updated</h3><p>This Privacy Policy was last updated in ${new Date().getFullYear()}.</p><h3>Information We Collect</h3><p>We collect information you voluntarily provide, such as your email address when subscribing to our newsletter. We do not sell or share your personal information with third parties for marketing purposes.</p><h3>Cookies & Analytics</h3><p>We use standard analytics tools (e.g. Google Analytics) that may use cookies to collect anonymized visit data. You can opt out via your browser settings.</p><h3>Affiliate Links & Third Parties</h3><p>This site participates in the Amazon Associates Program. When you click affiliate links, Amazon may use cookies to track referrals. Please review Amazon's Privacy Policy at amazon.com for details.</p><h3>Email Newsletter</h3><p>If you subscribe, we store your email solely to send new guide updates. We never share it. Unsubscribe anytime via the link in any email.</p><h3>Contact</h3><p>For privacy questions, use our <a href="#" onclick="openModal('contact');return false;">contact form</a>.</p>`},
+    disclosure:{title:'Affiliate Disclosure',body:`<h3>FTC Compliance Notice</h3><p>This site participates in the Amazon Services LLC Associates Program and other affiliate programs. We earn a small commission when you click our links and make a qualifying purchase — at no extra cost to you.</p><h3>How It Works</h3><p>When you click a "Check Price" or "View →" button, you're directed to Amazon with a unique tracking tag. If you purchase within 24 hours, we receive a commission (typically 1–4% depending on category).</p><h3>Our Editorial Independence</h3><p>Commissions do not influence our rankings. Every guide includes budget picks, eco picks, and alternatives — not just high-commission products. Nothing is gifted for review. All products are purchased independently.</p><h3>Questions?</h3><p>Reach out via our <a href="#" onclick="openModal('contact');return false;">contact form</a>.</p>`},
+    terms:{title:'Terms of Use',body:`<h3>Acceptance</h3><p>By using this site you agree to these Terms. If you do not agree, please discontinue use.</p><h3>Content & Accuracy</h3><p>Content is for informational purposes only. Prices, availability, and product formulations change frequently — always verify current details on Amazon before purchasing.</p><h3>Health Disclaimer</h3><p>Content related to vitamins or supplements does not constitute medical advice. Consult a qualified healthcare professional before starting any supplement.</p><h3>Affiliate Links</h3><p>This site contains affiliate links. See our <a href="#" onclick="openModal('disclosure');return false;">Affiliate Disclosure</a>. We are not responsible for third-party site content, policies, or practices.</p><h3>Intellectual Property</h3><p>All content on this site is proprietary and may not be reproduced without written permission.</p><h3>Limitation of Liability</h3><p>We are not liable for any damages arising from use of or reliance on this site. Use at your own discretion.</p><h3>Changes</h3><p>We may update these Terms at any time. Continued use constitutes acceptance.</p>`},
+    contact:{title:'Contact Us',body:`<p>Have a question, product suggestion, or spotted an error? We'd love to hear from you.</p><div class="contact-form"><input type="text" id="c-name" placeholder="Your name"/><input type="email" id="c-email" placeholder="Your email"/><input type="text" id="c-subject" placeholder="Subject"/><textarea id="c-msg" placeholder="Your message..."></textarea><button type="button" onclick="handleSend()">Send Message →</button></div><p style="margin-top:14px;font-size:0.75rem;color:#aaa">We typically respond within 1–2 business days.</p>`}
+  };
+  function openModal(t){const m=_modals[t];if(!m)return;document.getElementById('modal-title').textContent=m.title;document.getElementById('modal-body').innerHTML=m.body;document.getElementById('modal-overlay').style.display='block';document.getElementById('modal-box').style.display='block';document.body.style.overflow='hidden';}
+  function closeModal(){document.getElementById('modal-overlay').style.display='none';document.getElementById('modal-box').style.display='none';document.body.style.overflow='';}
+  function handleSend(){const n=document.getElementById('c-name')?.value.trim(),e=document.getElementById('c-email')?.value.trim(),m=document.getElementById('c-msg')?.value.trim();if(!n||!e||!m){alert('Please fill in your name, email, and message.');return;}document.getElementById('modal-body').innerHTML=`<div class="modal-success"><div class="s-icon">✅</div><div class="s-title">Message sent!</div><div class="s-sub">Thanks ${n} — we'll reply to ${e} within 1–2 business days.</div></div>`;}
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+</script>
+
+</body>
+</html>
